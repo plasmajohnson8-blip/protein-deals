@@ -1,0 +1,4493 @@
+{
+ "woolworths:6096479": {
+  "kcal_100": 56.64435946462715,
+  "kcal_serve": 226.5774378585086,
+  "protein_100": 7.7,
+  "protein_serve": 30.8,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6092700": {
+  "kcal_100": 56.16634799235182,
+  "kcal_serve": 151.76864244741873,
+  "protein_100": 7.7,
+  "protein_serve": 20.8,
+  "serve_g": 270.0,
+  "serves": 1.0
+ },
+ "woolworths:6047990": {
+  "kcal_100": 66.20458891013384,
+  "kcal_serve": 265.2963671128107,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:771258": {
+  "kcal_100": 68.83365200764818,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:771267": {
+  "kcal_100": 68.83365200764818,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:788553": {
+  "kcal_100": 67.39961759082217,
+  "kcal_serve": 286.80688336520075,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:6098141": {
+  "kcal_100": 68.83365200764818,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:121532": {
+  "kcal_100": 67.39961759082217,
+  "kcal_serve": 286.80688336520075,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:6092680": {
+  "kcal_100": 56.883365200764814,
+  "kcal_serve": 153.68068833652006,
+  "protein_100": 7.7,
+  "protein_serve": 20.8,
+  "serve_g": 270.0,
+  "serves": 1.0
+ },
+ "woolworths:6092660": {
+  "kcal_100": 55.21032504780114,
+  "kcal_serve": 149.13957934990438,
+  "protein_100": 7.7,
+  "protein_serve": 20.8,
+  "serve_g": 270.0,
+  "serves": 1.0
+ },
+ "woolworths:6049206": {
+  "kcal_100": 64.2925430210325,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6049883": {
+  "kcal_100": 67.39961759082217,
+  "kcal_serve": 270.07648183556404,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6024655": {
+  "kcal_100": 68.83365200764818,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:263703": {
+  "kcal_100": 67.39961759082217,
+  "kcal_serve": 286.80688336520075,
+  "protein_100": 7.1,
+  "protein_serve": 30.2,
+  "serve_g": 425.0,
+  "serves": 1.0
+ },
+ "woolworths:6050493": {
+  "kcal_100": 64.77055449330784,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:211476": {
+  "kcal_100": 97.99235181644359,
+  "kcal_serve": 243.78585086042065,
+  "protein_100": 5.0,
+  "protein_serve": 12.5,
+  "serve_g": 250.0,
+  "serves": 3.0
+ },
+ "woolworths:6020777": {
+  "kcal_100": 59.27342256214149,
+  "kcal_serve": 148.18355640535373,
+  "protein_100": 6.0,
+  "protein_serve": 15.0,
+  "serve_g": 250.0,
+  "serves": 3.0
+ },
+ "woolworths:6099197": {
+  "kcal_100": 65.72657743785851,
+  "kcal_serve": 262.90630975143404,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 2.5
+ },
+ "woolworths:6098649": {
+  "kcal_100": 63.81453154875717,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 2.5
+ },
+ "woolworths:6060447": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6060445": {
+  "kcal_100": 66.68260038240918,
+  "kcal_serve": 99.90439770554492,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6061963": {
+  "kcal_100": 65.24856596558317,
+  "kcal_serve": 97.99235181644359,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6060313": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6004850": {
+  "kcal_100": 82.21797323135755,
+  "kcal_serve": 131.45315487571702,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6062463": {
+  "kcal_100": 73.37476099426387,
+  "kcal_serve": 110.18164435946463,
+  "protein_100": 7.2,
+  "protein_serve": 10.8,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6061710": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.3,
+  "protein_serve": 15.4,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6060414": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6062163": {
+  "kcal_100": 61.185468451242826,
+  "kcal_serve": 91.77820267686424,
+  "protein_100": 10.1,
+  "protein_serve": 15.1,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6004730": {
+  "kcal_100": 60.46845124282983,
+  "kcal_serve": 90.82217973231357,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6062438": {
+  "kcal_100": 74.09177820267686,
+  "kcal_serve": 111.1376673040153,
+  "protein_100": 7.2,
+  "protein_serve": 10.8,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6038891": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.1,
+  "protein_serve": 15.1,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6039009": {
+  "kcal_100": 140.2963671128107,
+  "kcal_serve": 224.4263862332696,
+  "protein_100": 6.3,
+  "protein_serve": 10.1,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6004112": {
+  "kcal_100": 77.43785850860421,
+  "kcal_serve": 193.5946462715105,
+  "protein_100": 5.1,
+  "protein_serve": 12.8,
+  "serve_g": 250.0,
+  "serves": 4.0
+ },
+ "woolworths:6092668": {
+  "kcal_100": 64.53154875717017,
+  "kcal_serve": 103.25047801147227,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6060446": {
+  "kcal_100": 65.24856596558317,
+  "kcal_serve": 97.99235181644359,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6060266": {
+  "kcal_100": 63.5755258126195,
+  "kcal_serve": 95.36328871892925,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6059945": {
+  "kcal_100": 63.33652007648183,
+  "kcal_serve": 95.12428298279158,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6093176": {
+  "kcal_100": 61.4244741873805,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.2,
+  "protein_serve": 16.3,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6093201": {
+  "kcal_100": 64.05353728489483,
+  "kcal_serve": 102.53346080305927,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6061610": {
+  "kcal_100": 65.96558317399618,
+  "kcal_serve": 98.94837476099426,
+  "protein_100": 10.4,
+  "protein_serve": 15.6,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6092767": {
+  "kcal_100": 61.66347992351816,
+  "kcal_serve": 98.7093690248566,
+  "protein_100": 10.2,
+  "protein_serve": 16.3,
+  "serve_g": 160.0,
+  "serves": 4.5
+ },
+ "woolworths:6093181": {
+  "kcal_100": 59.751434034416825,
+  "kcal_serve": 95.60229445506691,
+  "protein_100": 10.1,
+  "protein_serve": 16.2,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6040153": {
+  "kcal_100": 61.4244741873805,
+  "kcal_serve": 92.25621414913958,
+  "protein_100": 10.1,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6062272": {
+  "kcal_100": 69.31166347992351,
+  "kcal_serve": 103.96749521988528,
+  "protein_100": 10.2,
+  "protein_serve": 15.3,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6092845": {
+  "kcal_100": 64.53154875717017,
+  "kcal_serve": 103.25047801147227,
+  "protein_100": 10.3,
+  "protein_serve": 16.5,
+  "serve_g": 160.0,
+  "serves": 4.37
+ },
+ "woolworths:6093192": {
+  "kcal_100": 65.48757170172084,
+  "kcal_serve": 98.23135755258126,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6004543": {
+  "kcal_100": 61.90248565965583,
+  "kcal_serve": 140.77437858508603,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6062524": {
+  "kcal_100": 74.80879541108986,
+  "kcal_serve": 112.33269598470363,
+  "protein_100": 7.2,
+  "protein_serve": 10.8,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6095550": {
+  "kcal_100": 73.1357552581262,
+  "kcal_serve": 124.28298279158699,
+  "protein_100": 9.6,
+  "protein_serve": 16.3,
+  "serve_g": 170.0,
+  "serves": 4.1
+ },
+ "woolworths:6092846": {
+  "kcal_100": 64.53154875717017,
+  "kcal_serve": 96.79732313575525,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6092817": {
+  "kcal_100": 78.39388145315488,
+  "kcal_serve": 125.47801147227533,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6093282": {
+  "kcal_100": 74.33078393881453,
+  "kcal_serve": 119.02485659655831,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6093751": {
+  "kcal_100": 80.06692160611854,
+  "kcal_serve": 128.10707456978966,
+  "protein_100": 10.0,
+  "protein_serve": 16.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6004840": {
+  "kcal_100": 75.52581261950286,
+  "kcal_serve": 120.93690248565966,
+  "protein_100": 10.2,
+  "protein_serve": 16.3,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6040115": {
+  "kcal_100": 75.04780114722753,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 10.2,
+  "protein_serve": 16.3,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6041651": {
+  "kcal_100": 370.4588910133843,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 43.5,
+  "protein_serve": 30.4,
+  "serve_g": 70.0,
+  "serves": 1.0
+ },
+ "woolworths:913555": {
+  "kcal_100": 339.3881453154876,
+  "kcal_serve": 203.63288718929255,
+  "protein_100": 25.9,
+  "protein_serve": 15.5,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:82063": {
+  "kcal_100": 336.9980879541109,
+  "kcal_serve": 202.19885277246652,
+  "protein_100": 27.9,
+  "protein_serve": 16.7,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6040828": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 274.8565965583174,
+  "protein_100": 43.0,
+  "protein_serve": 30.1,
+  "serve_g": 70.0,
+  "serves": 1.0
+ },
+ "woolworths:6035539": {
+  "kcal_100": 456.50095602294454,
+  "kcal_serve": 274.8565965583174,
+  "protein_100": 33.5,
+  "protein_serve": 20.1,
+  "serve_g": 60.0,
+  "serves": 12.0
+ },
+ "woolworths:913388": {
+  "kcal_100": 336.9980879541109,
+  "kcal_serve": 202.19885277246652,
+  "protein_100": 25.9,
+  "protein_serve": 15.5,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:913539": {
+  "kcal_100": 370.4588910133843,
+  "kcal_serve": 185.22944550669214,
+  "protein_100": 24.1,
+  "protein_serve": 12.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:286090": {
+  "kcal_100": 420.6500956022944,
+  "kcal_serve": 253.34608030592733,
+  "protein_100": 34.9,
+  "protein_serve": 20.9,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:504994": {
+  "kcal_100": 346.5583173996176,
+  "kcal_serve": 207.21797323135755,
+  "protein_100": 32.0,
+  "protein_serve": 19.2,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6090718": {
+  "kcal_100": 468.4512428298279,
+  "kcal_serve": 282.0267686424474,
+  "protein_100": 33.3,
+  "protein_serve": 20.0,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:79375": {
+  "kcal_100": 353.7284894837476,
+  "kcal_serve": 176.8642447418738,
+  "protein_100": 24.0,
+  "protein_serve": 12.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6041557": {
+  "kcal_100": 425.43021032504777,
+  "kcal_serve": 389.5793499043977,
+  "protein_100": 52.7,
+  "protein_serve": 48.5,
+  "serve_g": 92.0,
+  "serves": 1.0
+ },
+ "woolworths:6041913": {
+  "kcal_100": 425.43021032504777,
+  "kcal_serve": 391.96940726577435,
+  "protein_100": 52.4,
+  "protein_serve": 48.2,
+  "serve_g": 92.0,
+  "serves": 1.0
+ },
+ "woolworths:6000599": {
+  "kcal_100": 356.1185468451243,
+  "kcal_serve": 178.05927342256214,
+  "protein_100": 24.2,
+  "protein_serve": 12.1,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6065580": {
+  "kcal_100": 415.8699808795411,
+  "kcal_serve": 248.56596558317398,
+  "protein_100": 33.8,
+  "protein_serve": 20.3,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6045955": {
+  "kcal_100": 432.6003824091778,
+  "kcal_serve": 396.7495219885277,
+  "protein_100": 52.5,
+  "protein_serve": 48.3,
+  "serve_g": 92.0,
+  "serves": 1.0
+ },
+ "woolworths:508122": {
+  "kcal_100": 339.3881453154876,
+  "kcal_serve": 203.63288718929255,
+  "protein_100": 31.0,
+  "protein_serve": 18.6,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6039051": {
+  "kcal_100": 516.2523900573614,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 30.0,
+  "protein_serve": 15.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:706807": {
+  "kcal_100": 339.3881453154876,
+  "kcal_serve": 203.8718929254302,
+  "protein_100": 30.3,
+  "protein_serve": 18.2,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:919616": {
+  "kcal_100": 389.5793499043977,
+  "kcal_serve": 213.91013384321224,
+  "protein_100": 29.5,
+  "protein_serve": 16.2,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:396243": {
+  "kcal_100": 339.3881453154876,
+  "kcal_serve": 202.91586998087953,
+  "protein_100": 32.7,
+  "protein_serve": 19.6,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6091095": {
+  "kcal_100": 377.62906309751435,
+  "kcal_serve": 365.67877629063094,
+  "protein_100": 51.6,
+  "protein_serve": 50.1,
+  "serve_g": 97.0,
+  "serves": 1.0
+ },
+ "woolworths:6041660": {
+  "kcal_100": 368.06883365200764,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 43.9,
+  "protein_serve": 30.7,
+  "serve_g": 70.0,
+  "serves": 1.0
+ },
+ "woolworths:6064526": {
+  "kcal_100": 396.7495219885277,
+  "kcal_serve": 218.45124282982792,
+  "protein_100": 29.2,
+  "protein_serve": 16.1,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:6027807": {
+  "kcal_100": 407.0267686424474,
+  "kcal_serve": 244.26386233269596,
+  "protein_100": 34.2,
+  "protein_serve": 20.5,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6034216": {
+  "kcal_100": 420.6500956022944,
+  "kcal_serve": 209.8470363288719,
+  "protein_100": 33.9,
+  "protein_serve": 17.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:65398": {
+  "kcal_100": 403.9196940726577,
+  "kcal_serve": 222.2753346080306,
+  "protein_100": 34.2,
+  "protein_serve": 18.8,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:6034206": {
+  "kcal_100": 420.6500956022944,
+  "kcal_serve": 209.8470363288719,
+  "protein_100": 33.9,
+  "protein_serve": 17.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6092500": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 219.40726577437857,
+  "protein_100": 34.9,
+  "protein_serve": 19.2,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:66717": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 219.8852772466539,
+  "protein_100": 36.9,
+  "protein_serve": 20.3,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:66576": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 215.5831739961759,
+  "protein_100": 36.9,
+  "protein_serve": 20.3,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:6092098": {
+  "kcal_100": 413.4799235181644,
+  "kcal_serve": 185.94646271510516,
+  "protein_100": 30.6,
+  "protein_serve": 13.8,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6035063": {
+  "kcal_100": 413.4799235181644,
+  "kcal_serve": 207.21797323135755,
+  "protein_100": 34.0,
+  "protein_serve": 17.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6065373": {
+  "kcal_100": 420.6500956022944,
+  "kcal_serve": 253.34608030592733,
+  "protein_100": 34.3,
+  "protein_serve": 20.6,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:600472": {
+  "kcal_100": 341.7782026768642,
+  "kcal_serve": 204.82791586998087,
+  "protein_100": 32.0,
+  "protein_serve": 19.2,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6091968": {
+  "kcal_100": 377.62906309751435,
+  "kcal_serve": 227.05544933078394,
+  "protein_100": 35.9,
+  "protein_serve": 21.5,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:920750": {
+  "kcal_100": 389.5793499043977,
+  "kcal_serve": 214.1491395793499,
+  "protein_100": 29.3,
+  "protein_serve": 16.1,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:6064919": {
+  "kcal_100": 509.08221797323137,
+  "kcal_serve": 253.34608030592733,
+  "protein_100": 30.0,
+  "protein_serve": 15.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6041554": {
+  "kcal_100": 513.8623326959847,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 30.1,
+  "protein_serve": 15.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:116577": {
+  "kcal_100": 501.9120458891013,
+  "kcal_serve": 191.20458891013382,
+  "protein_100": 24.0,
+  "protein_serve": 9.1,
+  "serves": 5.0
+ },
+ "woolworths:6004965": {
+  "kcal_100": 487.5717017208413,
+  "kcal_serve": 200.2868068833652,
+  "protein_100": 22.1,
+  "protein_serve": 9.1,
+  "serve_g": 41.0,
+  "serves": 5.0
+ },
+ "woolworths:174870": {
+  "kcal_100": 473.23135755258124,
+  "kcal_serve": 180.21032504780115,
+  "protein_100": 26.2,
+  "protein_serve": 10.0,
+  "serve_g": 38.0
+ },
+ "woolworths:175803": {
+  "kcal_100": 470.8413001912046,
+  "kcal_serve": 179.25430210325047,
+  "protein_100": 26.2,
+  "protein_serve": 10.0,
+  "serve_g": 38.0,
+  "serves": 5.0
+ },
+ "woolworths:6054565": {
+  "kcal_100": 468.4512428298279,
+  "kcal_serve": 187.38049713193115,
+  "protein_100": 27.6,
+  "protein_serve": 11.0,
+  "serve_g": 40.0,
+  "serves": 5.0
+ },
+ "woolworths:6054557": {
+  "kcal_100": 380.019120458891,
+  "kcal_serve": 121.65391969407266,
+  "protein_100": 20.8,
+  "protein_serve": 6.7,
+  "serve_g": 32.0,
+  "serves": 5.0
+ },
+ "woolworths:6055375": {
+  "kcal_100": 494.7418738049713,
+  "kcal_serve": 197.8967495219885,
+  "protein_100": 26.0,
+  "protein_serve": 10.4,
+  "serve_g": 40.0,
+  "serves": 4.0
+ },
+ "woolworths:6055305": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 139.81835564053537,
+  "protein_100": 20.0,
+  "protein_serve": 7.0,
+  "serve_g": 35.0,
+  "serves": 5.0
+ },
+ "woolworths:307557": {
+  "kcal_100": 400.33460803059273,
+  "kcal_serve": 139.81835564053537,
+  "protein_100": 20.0,
+  "protein_serve": 7.0,
+  "serve_g": 35.0,
+  "serves": 5.0
+ },
+ "woolworths:956079": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 137.18929254302103,
+  "protein_100": 20.0,
+  "protein_serve": 7.0,
+  "serve_g": 35.0,
+  "serves": 5.0
+ },
+ "woolworths:6054783": {
+  "kcal_100": 389.5793499043977,
+  "kcal_serve": 124.76099426386233,
+  "protein_100": 21.7,
+  "protein_serve": 6.9,
+  "serve_g": 32.0,
+  "serves": 5.0
+ },
+ "woolworths:6054619": {
+  "kcal_100": 382.40917782026764,
+  "kcal_serve": 122.37093690248565,
+  "protein_100": 21.1,
+  "protein_serve": 6.8,
+  "serve_g": 32.0,
+  "serves": 5.0
+ },
+ "woolworths:6069238": {
+  "kcal_100": 456.50095602294454,
+  "kcal_serve": 43.738049713193114,
+  "protein_100": 20.7,
+  "protein_serve": 8.3,
+  "serve_g": 40.0,
+  "serves": 5.0
+ },
+ "woolworths:235521": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 139.81835564053537,
+  "protein_100": 20.0,
+  "protein_serve": 7.0,
+  "serve_g": 35.0,
+  "serves": 5.0
+ },
+ "woolworths:236077": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 139.5793499043977,
+  "protein_100": 20.0,
+  "protein_serve": 7.0,
+  "serve_g": 35.0,
+  "serves": 5.0
+ },
+ "woolworths:6054974": {
+  "kcal_100": 473.23135755258124,
+  "kcal_serve": 189.77055449330783,
+  "protein_100": 21.1,
+  "protein_serve": 8.4,
+  "serve_g": 40.0,
+  "serves": 5.0
+ },
+ "woolworths:6000194": {
+  "kcal_100": 473.23135755258124,
+  "kcal_serve": 189.53154875717016,
+  "protein_100": 20.0,
+  "protein_serve": 8.1,
+  "serve_g": 40.0,
+  "serves": 5.0
+ },
+ "woolworths:6091194": {
+  "kcal_100": 439.7705544933078,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 17.2,
+  "protein_serve": 10.0,
+  "serve_g": 58.0,
+  "serves": 1.0
+ },
+ "woolworths:71900": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 187.61950286806882,
+  "protein_100": 20.9,
+  "protein_serve": 10.4,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6002075": {
+  "kcal_100": 415.8699808795411,
+  "kcal_serve": 207.93499043977056,
+  "protein_100": 27.8,
+  "protein_serve": 13.9,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:390878": {
+  "kcal_100": 418.97705544933075,
+  "kcal_serve": 209.36902485659655,
+  "protein_100": 25.9,
+  "protein_serve": 13.0,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:972674": {
+  "kcal_100": 418.0210325047801,
+  "kcal_serve": 208.8910133843212,
+  "protein_100": 26.9,
+  "protein_serve": 13.4,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6092064": {
+  "kcal_100": 439.7705544933078,
+  "kcal_serve": 175.90822179732314,
+  "protein_100": 12.9,
+  "protein_serve": 5.2,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:300875": {
+  "kcal_100": 439.7705544933078,
+  "kcal_serve": 219.8852772466539,
+  "protein_100": 46.0,
+  "protein_serve": 23.0,
+  "serve_g": 50.0,
+  "serves": 2.7
+ },
+ "woolworths:6092004": {
+  "kcal_100": 485.1816443594646,
+  "kcal_serve": 194.07265774378584,
+  "protein_100": 12.4,
+  "protein_serve": 5.0,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:6047630": {
+  "kcal_100": 530.5927342256214,
+  "kcal_serve": 233.50860420650093,
+  "protein_100": 17.0,
+  "protein_serve": 7.5,
+  "serve_g": 44.0,
+  "serves": 1.0
+ },
+ "woolworths:6090705": {
+  "kcal_100": 401.52963671128106,
+  "kcal_serve": 112.33269598470363,
+  "protein_100": 19.2,
+  "protein_serve": 5.4,
+  "serve_g": 28.0,
+  "serves": 6.0
+ },
+ "woolworths:6095079": {
+  "kcal_100": 380.019120458891,
+  "kcal_serve": 144.35946462715106,
+  "protein_100": 26.9,
+  "protein_serve": 10.2,
+  "serve_g": 38.0,
+  "serves": 1.0
+ },
+ "woolworths:74192": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 187.61950286806882,
+  "protein_100": 20.5,
+  "protein_serve": 10.2,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:104177": {
+  "kcal_100": 456.50095602294454,
+  "kcal_serve": 205.54493307839388,
+  "protein_100": 21.2,
+  "protein_serve": 9.5,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6047262": {
+  "kcal_100": 521.0325047801147,
+  "kcal_serve": 229.20650095602292,
+  "protein_100": 18.0,
+  "protein_serve": 7.9,
+  "serve_g": 44.0,
+  "serves": 1.0
+ },
+ "woolworths:105158": {
+  "kcal_100": 432.1223709369025,
+  "kcal_serve": 194.55066921606118,
+  "protein_100": 21.1,
+  "protein_serve": 9.5,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6007256": {
+  "kcal_100": 489.96175908221795,
+  "kcal_serve": 220.36328871892925,
+  "protein_100": 20.7,
+  "protein_serve": 9.3,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6004881": {
+  "kcal_100": 415.8699808795411,
+  "kcal_serve": 241.39579349904398,
+  "protein_100": 17.7,
+  "protein_serve": 10.3,
+  "serve_g": 58.0,
+  "serves": 3.0
+ },
+ "woolworths:6092179": {
+  "kcal_100": 377.62906309751435,
+  "kcal_serve": 169.93307839388146,
+  "protein_100": 22.4,
+  "protein_serve": 10.1,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:741436": {
+  "kcal_100": 437.3804971319311,
+  "kcal_serve": 253.34608030592733,
+  "protein_100": 17.2,
+  "protein_serve": 10.0,
+  "serve_g": 58.0,
+  "serves": 3.0
+ },
+ "woolworths:6091995": {
+  "kcal_100": 377.62906309751435,
+  "kcal_serve": 169.93307839388146,
+  "protein_100": 22.2,
+  "protein_serve": 10.0,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6091959": {
+  "kcal_100": 382.40917782026764,
+  "kcal_serve": 172.08413001912047,
+  "protein_100": 23.1,
+  "protein_serve": 10.4,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:723680": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 159.65583173996174,
+  "protein_100": 21.5,
+  "protein_serve": 8.6,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:6092013": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 168.7380497131931,
+  "protein_100": 22.2,
+  "protein_serve": 10.0,
+  "serve_g": 45.0,
+  "serves": 1.0
+ },
+ "woolworths:6092065": {
+  "kcal_100": 595.1242829827916,
+  "kcal_serve": 296.36711281070745,
+  "protein_100": 20.5,
+  "protein_serve": 10.2,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6091989": {
+  "kcal_100": 532.982791586998,
+  "kcal_serve": 234.46462715105162,
+  "protein_100": 17.0,
+  "protein_serve": 7.5,
+  "serve_g": 44.0,
+  "serves": 1.0
+ },
+ "woolworths:102753": {
+  "kcal_100": 380.019120458891,
+  "kcal_serve": 190.0095602294455,
+  "protein_100": 20.5,
+  "protein_serve": 10.2,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6091943": {
+  "kcal_100": 590.3441682600383,
+  "kcal_serve": 296.36711281070745,
+  "protein_100": 20.9,
+  "protein_serve": 10.4,
+  "serve_g": 50.0,
+  "serves": 1.0
+ },
+ "woolworths:6091202": {
+  "kcal_100": 418.26003824091777,
+  "kcal_serve": 117.35181644359464,
+  "protein_100": 20.9,
+  "protein_serve": 5.9,
+  "serve_g": 28.0,
+  "serves": 6.0
+ },
+ "woolworths:6094677": {
+  "kcal_100": 380.019120458891,
+  "kcal_serve": 144.35946462715106,
+  "protein_100": 26.9,
+  "protein_serve": 10.2,
+  "serve_g": 38.0,
+  "serves": 1.0
+ },
+ "woolworths:103297": {
+  "kcal_100": 336.9980879541109,
+  "kcal_serve": 101.09942638623326,
+  "protein_100": 78.7,
+  "protein_serve": 23.6,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:6041497": {
+  "kcal_100": 344.16826003824093,
+  "kcal_serve": 103.25047801147227,
+  "protein_100": 78.9,
+  "protein_serve": 23.7,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:915466": {
+  "kcal_100": 348.9483747609942,
+  "kcal_serve": 104.68451242829828,
+  "protein_100": 78.7,
+  "protein_serve": 23.6,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:6091111": {
+  "kcal_100": 336.9980879541109,
+  "kcal_serve": 118.06883365200764,
+  "protein_100": 57.1,
+  "protein_serve": 20.0,
+  "serve_g": 35.0,
+  "serves": 9.0
+ },
+ "woolworths:6091072": {
+  "kcal_100": 334.6080305927342,
+  "kcal_serve": 117.11281070745697,
+  "protein_100": 58.9,
+  "protein_serve": 20.6,
+  "serve_g": 35.0,
+  "serves": 9.0
+ },
+ "woolworths:915503": {
+  "kcal_100": 346.5583173996176,
+  "kcal_serve": 103.96749521988528,
+  "protein_100": 78.7,
+  "protein_serve": 23.6,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:6091124": {
+  "kcal_100": 336.9980879541109,
+  "kcal_serve": 112.33269598470363,
+  "protein_100": 75.8,
+  "protein_serve": 25.3,
+  "serve_g": 33.3,
+  "serves": 9.0
+ },
+ "woolworths:79369": {
+  "kcal_100": 356.1185468451243,
+  "kcal_serve": 142.44741873804972,
+  "protein_100": 61.1,
+  "protein_serve": 24.4,
+  "serve_g": 40.0,
+  "serves": 10.0
+ },
+ "woolworths:103197": {
+  "kcal_100": 344.16826003824093,
+  "kcal_serve": 103.25047801147227,
+  "protein_100": 78.7,
+  "protein_serve": 23.6,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:919320": {
+  "kcal_100": 380.019120458891,
+  "kcal_serve": 114.0057361376673,
+  "protein_100": 69.0,
+  "protein_serve": 20.7,
+  "serve_g": 30.0,
+  "serves": 10.0
+ },
+ "woolworths:6059410": {
+  "kcal_100": 356.1185468451243,
+  "kcal_serve": 64.05353728489483,
+  "protein_100": 87.6,
+  "protein_serve": 15.8,
+  "serve_g": 18.0,
+  "serves": 10.0
+ },
+ "woolworths:6091972": {
+  "kcal_100": 38.24091778202677,
+  "kcal_serve": 6.21414913957935,
+  "protein_100": 3.3,
+  "protein_serve": 0.5,
+  "serve_g": 16.0,
+  "serves": 8.0
+ },
+ "woolworths:6026666": {
+  "kcal_100": 317.8776290630975,
+  "kcal_serve": 114.48374760994264,
+  "protein_100": 28.0,
+  "protein_serve": 10.1,
+  "serve_g": 36.0,
+  "serves": 1.0
+ },
+ "woolworths:6020138": {
+  "kcal_100": 205.54493307839388,
+  "kcal_serve": 184.99043977055447,
+  "protein_100": 11.8,
+  "protein_serve": 10.6,
+  "serve_g": 90.0,
+  "serves": 4.0
+ },
+ "woolworths:6010743": {
+  "kcal_100": 41.10898661567877,
+  "kcal_serve": 164.4359464627151,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6085843": {
+  "kcal_100": 47.801147227533455,
+  "kcal_serve": 19.120458891013385,
+  "protein_100": 1.7,
+  "protein_serve": 0.7,
+  "serve_g": 43.0,
+  "serves": 4.0
+ },
+ "woolworths:6060291": {
+  "kcal_100": 0.0,
+  "kcal_serve": 0.0,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 15.0,
+  "serves": 28.0
+ },
+ "woolworths:307532": {
+  "kcal_100": 17.447418738049713,
+  "kcal_serve": 1.6730401529636711,
+  "protein_100": 4.5,
+  "protein_serve": 0.4,
+  "serve_g": 10.0,
+  "serves": 28.0
+ },
+ "woolworths:6011406": {
+  "kcal_100": 21.749521988527725,
+  "kcal_serve": 86.9980879541109,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6079038": {
+  "kcal_100": 265.2963671128107,
+  "kcal_serve": 84.8470363288719,
+  "protein_100": 33.2,
+  "protein_serve": 10.6,
+  "serve_g": 32.0,
+  "serves": 12.5
+ },
+ "woolworths:6079166": {
+  "kcal_100": 265.2963671128107,
+  "kcal_serve": 132.64818355640534,
+  "protein_100": 32.2,
+  "protein_serve": 16.1,
+  "serve_g": 50.0,
+  "serves": 8.0
+ },
+ "woolworths:6098642": {
+  "kcal_100": 163.95793499043975,
+  "kcal_serve": 640.5353728489483,
+  "protein_100": 10.3,
+  "protein_serve": 40.2,
+  "serve_g": 390.0,
+  "serves": 1.0
+ },
+ "woolworths:387014": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 176.8642447418738,
+  "protein_100": 24.1,
+  "protein_serve": 10.8,
+  "serve_g": 45.0,
+  "serves": 11.0
+ },
+ "woolworths:6092031": {
+  "kcal_100": 38.24091778202677,
+  "kcal_serve": 6.21414913957935,
+  "protein_100": 3.3,
+  "protein_serve": 0.5,
+  "serve_g": 16.0,
+  "serves": 8.0
+ },
+ "woolworths:6039833": {
+  "kcal_100": 140.53537284894836,
+  "kcal_serve": 224.90439770554494,
+  "protein_100": 6.3,
+  "protein_serve": 10.1,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:322722": {
+  "kcal_100": 554.4933078393881,
+  "kcal_serve": 110.89866156787762,
+  "protein_100": 30.0,
+  "protein_serve": 6.0,
+  "serve_g": 20.0,
+  "serves": 19.0
+ },
+ "woolworths:679375": {
+  "kcal_100": 561.6634799235181,
+  "kcal_serve": 112.33269598470363,
+  "protein_100": 32.0,
+  "protein_serve": 6.4,
+  "serve_g": 20.0,
+  "serves": 19.0
+ },
+ "woolworths:202140": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 156.78776290630975,
+  "protein_100": 20.2,
+  "protein_serve": 8.1,
+  "serve_g": 40.0,
+  "serves": 11.0
+ },
+ "woolworths:6028295": {
+  "kcal_100": 210.3250478011472,
+  "kcal_serve": 163.95793499043975,
+  "protein_100": 13.4,
+  "protein_serve": 10.5,
+  "serve_g": 78.0,
+  "serves": 9.0
+ },
+ "woolworths:6054597": {
+  "kcal_100": 456.50095602294454,
+  "kcal_serve": 205.54493307839388,
+  "protein_100": 22.6,
+  "protein_serve": 10.2,
+  "serve_g": 45.0,
+  "serves": 10.0
+ },
+ "woolworths:6079349": {
+  "kcal_100": 310.70745697896746,
+  "kcal_serve": 77.67686424474186,
+  "protein_100": 28.0,
+  "protein_serve": 7.0,
+  "serve_g": 25.0,
+  "serves": 20.0
+ },
+ "woolworths:6079454": {
+  "kcal_100": 310.70745697896746,
+  "kcal_serve": 77.67686424474186,
+  "protein_100": 28.0,
+  "protein_serve": 7.0,
+  "serve_g": 25.0,
+  "serves": 20.0
+ },
+ "woolworths:6067336": {
+  "kcal_100": 427.8202676864245,
+  "kcal_serve": 149.61759082217972,
+  "protein_100": 20.6,
+  "protein_serve": 7.2,
+  "serve_g": 35.0,
+  "serves": 10.0
+ },
+ "woolworths:6084416": {
+  "kcal_100": 391.96940726577435,
+  "kcal_serve": 157.7437858508604,
+  "protein_100": 13.1,
+  "protein_serve": 5.3,
+  "serve_g": 40.0,
+  "serves": 13.0
+ },
+ "woolworths:6084824": {
+  "kcal_100": 389.5793499043977,
+  "kcal_serve": 155.35372848948373,
+  "protein_100": 20.2,
+  "protein_serve": 8.1,
+  "serve_g": 40.0,
+  "serves": 10.0
+ },
+ "woolworths:6067043": {
+  "kcal_100": 466.06118546845124,
+  "kcal_serve": 163.0019120458891,
+  "protein_100": 21.6,
+  "protein_serve": 7.6,
+  "serve_g": 35.0,
+  "serves": 10.0
+ },
+ "woolworths:6028304": {
+  "kcal_100": 253.34608030592733,
+  "kcal_serve": 197.65774378585084,
+  "protein_100": 15.5,
+  "protein_serve": 12.1,
+  "serve_g": 78.0,
+  "serves": 9.0
+ },
+ "woolworths:171712": {
+  "kcal_100": 38.47992351816443,
+  "kcal_serve": 96.5583173996176,
+  "protein_100": 4.1,
+  "protein_serve": 10.2,
+  "serve_g": 250.0,
+  "serves": 4.0
+ },
+ "woolworths:679383": {
+  "kcal_100": 559.2734225621415,
+  "kcal_serve": 111.85468451242829,
+  "protein_100": 32.0,
+  "protein_serve": 6.4,
+  "serve_g": 20.0,
+  "serves": 19.0
+ },
+ "woolworths:60974": {
+  "kcal_100": 177.34225621414913,
+  "kcal_serve": 621.4149139579349,
+  "protein_100": 12.7,
+  "protein_serve": 44.4,
+  "serve_g": 350.0,
+  "serves": 1.0
+ },
+ "woolworths:155237": {
+  "kcal_100": 215.10516252390056,
+  "kcal_serve": 134.321223709369,
+  "protein_100": 16.0,
+  "protein_serve": 10.0,
+  "serve_g": 62.5,
+  "serves": 4.0
+ },
+ "woolworths:79407": {
+  "kcal_100": 67.87762906309752,
+  "kcal_serve": 169.6940726577438,
+  "protein_100": 4.0,
+  "protein_serve": 10.0,
+  "serve_g": 250.0,
+  "serves": 4.0
+ },
+ "woolworths:6020935": {
+  "kcal_100": 153.68068833652006,
+  "kcal_serve": 614.244741873805,
+  "protein_100": 10.0,
+  "protein_serve": 40.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:908420": {
+  "kcal_100": 50.19120458891013,
+  "kcal_serve": 21.510516252390058,
+  "protein_100": 2.0,
+  "protein_serve": 0.8,
+  "serve_g": 43.0,
+  "serves": 4.0
+ },
+ "woolworths:908856": {
+  "kcal_100": 54.97131931166348,
+  "kcal_serve": 23.900573613766728,
+  "protein_100": 1.8,
+  "protein_serve": 0.8,
+  "serve_g": 43.0,
+  "serves": 4.0
+ },
+ "woolworths:240473": {
+  "kcal_100": 245.21988527724665,
+  "kcal_serve": 171.60611854684512,
+  "protein_100": 19.4,
+  "protein_serve": 13.6,
+  "serve_g": 70.0,
+  "serves": 6.0
+ },
+ "woolworths:6085812": {
+  "kcal_100": 133.8432122370937,
+  "kcal_serve": 413.4799235181644,
+  "protein_100": 10.0,
+  "protein_serve": 31.0,
+  "serve_g": 43.0,
+  "serves": 4.0
+ },
+ "woolworths:6043698": {
+  "kcal_100": 245.21988527724665,
+  "kcal_serve": 171.60611854684512,
+  "protein_100": 19.3,
+  "protein_serve": 13.5,
+  "serve_g": 70.0,
+  "serves": 6.0
+ },
+ "woolworths:910382": {
+  "kcal_100": 394.35946462715106,
+  "kcal_serve": 176.8642447418738,
+  "protein_100": 28.3,
+  "protein_serve": 12.7,
+  "serve_g": 45.0,
+  "serves": 11.0
+ },
+ "woolworths:6081710": {
+  "kcal_100": 134.79923518164435,
+  "kcal_serve": 270.07648183556404,
+  "protein_100": 10.0,
+  "protein_serve": 20.0,
+  "serve_g": 200.0,
+  "serves": 1.0
+ },
+ "woolworths:583228": {
+  "kcal_100": 384.79923518164435,
+  "kcal_serve": 177.10325047801146,
+  "protein_100": 25.6,
+  "protein_serve": 11.8,
+  "serve_g": 46.0,
+  "serves": 8.0
+ },
+ "woolworths:576157": {
+  "kcal_100": 382.40917782026764,
+  "kcal_serve": 175.90822179732314,
+  "protein_100": 25.0,
+  "protein_serve": 11.5,
+  "serve_g": 46.0,
+  "serves": 8.0
+ },
+ "woolworths:6021370": {
+  "kcal_100": 68.11663479923519,
+  "kcal_serve": 272.46653919694074,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6097658": {
+  "kcal_100": 62.380497131931165,
+  "kcal_serve": 248.56596558317398,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6021341": {
+  "kcal_100": 70.26768642447418,
+  "kcal_serve": 282.0267686424474,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6074204": {
+  "kcal_100": 67.63862332695984,
+  "kcal_serve": 270.07648183556404,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:353338": {
+  "kcal_100": 80.06692160611854,
+  "kcal_serve": 200.2868068833652,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 3.0
+ },
+ "woolworths:6050505": {
+  "kcal_100": 64.53154875717017,
+  "kcal_serve": 258.1261950286807,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6097256": {
+  "kcal_100": 64.05353728489483,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6050651": {
+  "kcal_100": 65.96558317399618,
+  "kcal_serve": 262.90630975143404,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:353345": {
+  "kcal_100": 78.63288718929255,
+  "kcal_serve": 196.7017208413002,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 3.0
+ },
+ "woolworths:121502": {
+  "kcal_100": 61.90248565965583,
+  "kcal_serve": 310.70745697896746,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:575977": {
+  "kcal_100": 84.8470363288719,
+  "kcal_serve": 212.23709369024857,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6098548": {
+  "kcal_100": 62.61950286806883,
+  "kcal_serve": 313.09751434034416,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:72280": {
+  "kcal_100": 59.27342256214149,
+  "kcal_serve": 296.36711281070745,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:6087525": {
+  "kcal_100": 80.78393881453155,
+  "kcal_serve": 201.95984703632885,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6074551": {
+  "kcal_100": 58.31739961759082,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:768911": {
+  "kcal_100": 80.06692160611854,
+  "kcal_serve": 200.2868068833652,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6096832": {
+  "kcal_100": 57.36137667304015,
+  "kcal_serve": 286.80688336520075,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:121121": {
+  "kcal_100": 58.31739961759082,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 6.0,
+  "protein_serve": 30.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:6074109": {
+  "kcal_100": 80.78393881453155,
+  "kcal_serve": 403.9196940726577,
+  "protein_100": 7.0,
+  "protein_serve": 35.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:203759": {
+  "kcal_100": 85.80305927342256,
+  "kcal_serve": 214.62715105162522,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6058502": {
+  "kcal_100": 58.31739961759082,
+  "kcal_serve": 116.63479923518165,
+  "protein_100": 5.0,
+  "protein_serve": 10.0,
+  "serve_g": 200.0,
+  "serves": 1.0
+ },
+ "woolworths:6069495": {
+  "kcal_100": 174.71319311663478,
+  "kcal_serve": 69.78967495219885,
+  "protein_100": 13.6,
+  "protein_serve": 5.4,
+  "serve_g": 40.0,
+  "serves": 5.3
+ },
+ "woolworths:149568": {
+  "kcal_100": 85.08604206500955,
+  "kcal_serve": 212.71510516252388,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:479925": {
+  "kcal_100": 80.06692160611854,
+  "kcal_serve": 401.52963671128106,
+  "protein_100": 7.0,
+  "protein_serve": 35.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:6092670": {
+  "kcal_100": 55.21032504780114,
+  "kcal_serve": 220.84130019120457,
+  "protein_100": 7.7,
+  "protein_serve": 30.8,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:6092691": {
+  "kcal_100": 56.16634799235182,
+  "kcal_serve": 224.66539196940727,
+  "protein_100": 7.7,
+  "protein_serve": 30.8,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:847775": {
+  "kcal_100": 85.08604206500955,
+  "kcal_serve": 425.43021032504777,
+  "protein_100": 7.0,
+  "protein_serve": 35.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:717254": {
+  "kcal_100": 80.06692160611854,
+  "kcal_serve": 200.2868068833652,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:6016107": {
+  "kcal_100": 81.02294455066921,
+  "kcal_serve": 202.67686424474186,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6097348": {
+  "kcal_100": 72.89674952198853,
+  "kcal_serve": 291.5869980879541,
+  "protein_100": 7.5,
+  "protein_serve": 30.0,
+  "serve_g": 400.0,
+  "serves": 1.0
+ },
+ "woolworths:750104": {
+  "kcal_100": 85.80305927342256,
+  "kcal_serve": 214.62715105162522,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:206404": {
+  "kcal_100": 84.8470363288719,
+  "kcal_serve": 212.23709369024857,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:6055619": {
+  "kcal_100": 84.8470363288719,
+  "kcal_serve": 212.23709369024857,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:750079": {
+  "kcal_100": 85.08604206500955,
+  "kcal_serve": 212.71510516252388,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:250655": {
+  "kcal_100": 85.32504780114722,
+  "kcal_serve": 425.43021032504777,
+  "protein_100": 7.1,
+  "protein_serve": 35.5,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:6055737": {
+  "kcal_100": 84.8470363288719,
+  "kcal_serve": 212.23709369024857,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 12.0
+ },
+ "woolworths:6087887": {
+  "kcal_100": 80.78393881453155,
+  "kcal_serve": 201.95984703632885,
+  "protein_100": 7.0,
+  "protein_serve": 17.5,
+  "serve_g": 250.0,
+  "serves": 6.0
+ },
+ "woolworths:6074485": {
+  "kcal_100": 59.27342256214149,
+  "kcal_serve": 177.82026768642447,
+  "protein_100": 6.0,
+  "protein_serve": 18.0,
+  "serve_g": 300.0,
+  "serves": 6.6
+ },
+ "woolworths:6039963": {
+  "kcal_100": 92.25621414913958,
+  "kcal_serve": 147.7055449330784,
+  "protein_100": 9.4,
+  "protein_serve": 15.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:105321": {
+  "kcal_100": 68.59464627151051,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:170475": {
+  "kcal_100": 99.18738049713193,
+  "kcal_serve": 168.7380497131931,
+  "protein_100": 9.0,
+  "protein_serve": 15.3,
+  "serve_g": 170.0,
+  "serves": 1.0
+ },
+ "woolworths:6061814": {
+  "kcal_100": 92.25621414913958,
+  "kcal_serve": 147.7055449330784,
+  "protein_100": 9.4,
+  "protein_serve": 15.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6035121": {
+  "kcal_100": 74.33078393881453,
+  "kcal_serve": 111.37667304015297,
+  "protein_100": 10.3,
+  "protein_serve": 15.4,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6062520": {
+  "kcal_100": 92.25621414913958,
+  "kcal_serve": 147.7055449330784,
+  "protein_100": 9.4,
+  "protein_serve": 15.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6040151": {
+  "kcal_100": 92.25621414913958,
+  "kcal_serve": 147.7055449330784,
+  "protein_100": 9.4,
+  "protein_serve": 15.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6037804": {
+  "kcal_100": 75.52581261950286,
+  "kcal_serve": 113.2887189292543,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6035164": {
+  "kcal_100": 75.2868068833652,
+  "kcal_serve": 112.81070745697896,
+  "protein_100": 10.2,
+  "protein_serve": 15.3,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:867015": {
+  "kcal_100": 56.883365200764814,
+  "kcal_serve": 90.82217973231357,
+  "protein_100": 9.5,
+  "protein_serve": 15.2,
+  "serve_g": 160.0,
+  "serves": 4.4
+ },
+ "woolworths:86817": {
+  "kcal_100": 59.99043977055449,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 9.4,
+  "protein_serve": 18.8,
+  "serve_g": 200.0,
+  "serves": 4.5
+ },
+ "woolworths:169531": {
+  "kcal_100": 88.91013384321224,
+  "kcal_serve": 151.05162523900572,
+  "protein_100": 9.0,
+  "protein_serve": 15.3,
+  "serve_g": 170.0,
+  "serves": 1.0
+ },
+ "woolworths:167289": {
+  "kcal_100": 68.59464627151051,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:6036528": {
+  "kcal_100": 74.33078393881453,
+  "kcal_serve": 111.37667304015297,
+  "protein_100": 10.3,
+  "protein_serve": 15.4,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6040113": {
+  "kcal_100": 92.25621414913958,
+  "kcal_serve": 147.7055449330784,
+  "protein_100": 9.4,
+  "protein_serve": 15.0,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:646684": {
+  "kcal_100": 56.883365200764814,
+  "kcal_serve": 91.06118546845124,
+  "protein_100": 9.5,
+  "protein_serve": 15.2,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:205064": {
+  "kcal_100": 68.11663479923519,
+  "kcal_serve": 119.26386233269598,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:794607": {
+  "kcal_100": 58.31739961759082,
+  "kcal_serve": 87.47609942638623,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:686250": {
+  "kcal_100": 58.556405353728486,
+  "kcal_serve": 93.69024856596558,
+  "protein_100": 9.6,
+  "protein_serve": 15.4,
+  "serve_g": 160.0,
+  "serves": 4.4
+ },
+ "woolworths:794731": {
+  "kcal_100": 62.8585086042065,
+  "kcal_serve": 94.16826003824092,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6039052": {
+  "kcal_100": 92.49521988527724,
+  "kcal_serve": 157.2657743785851,
+  "protein_100": 9.2,
+  "protein_serve": 15.6,
+  "serve_g": 170.0,
+  "serves": 1.0
+ },
+ "woolworths:186982": {
+  "kcal_100": 59.27342256214149,
+  "kcal_serve": 88.91013384321224,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:204716": {
+  "kcal_100": 58.556405353728486,
+  "kcal_serve": 93.69024856596558,
+  "protein_100": 9.5,
+  "protein_serve": 15.2,
+  "serve_g": 160.0,
+  "serves": 4.4
+ },
+ "woolworths:6039907": {
+  "kcal_100": 83.65200764818356,
+  "kcal_serve": 118.78585086042065,
+  "protein_100": 11.3,
+  "protein_serve": 16.0,
+  "serve_g": 142.0,
+  "serves": 1.0
+ },
+ "woolworths:391548": {
+  "kcal_100": 59.03441682600382,
+  "kcal_serve": 94.40726577437859,
+  "protein_100": 9.7,
+  "protein_serve": 15.5,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:646706": {
+  "kcal_100": 58.556405353728486,
+  "kcal_serve": 93.69024856596558,
+  "protein_100": 9.6,
+  "protein_serve": 15.4,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6063946": {
+  "kcal_100": 60.22944550669216,
+  "kcal_serve": 114.24474187380497,
+  "protein_100": 10.6,
+  "protein_serve": 20.2,
+  "serve_g": 190.0,
+  "serves": 1.0
+ },
+ "woolworths:525889": {
+  "kcal_100": 126.67304015296367,
+  "kcal_serve": 202.67686424474186,
+  "protein_100": 6.9,
+  "protein_serve": 10.9,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:646685": {
+  "kcal_100": 58.31739961759082,
+  "kcal_serve": 93.21223709369025,
+  "protein_100": 9.5,
+  "protein_serve": 15.2,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6058496": {
+  "kcal_100": 59.99043977055449,
+  "kcal_serve": 114.0057361376673,
+  "protein_100": 10.6,
+  "protein_serve": 20.2,
+  "serve_g": 190.0,
+  "serves": 4.7
+ },
+ "woolworths:6063017": {
+  "kcal_100": 83.89101338432123,
+  "kcal_serve": 209.8470363288719,
+  "protein_100": 8.2,
+  "protein_serve": 20.5,
+  "serve_g": 250.0,
+  "serves": 2.0
+ },
+ "woolworths:686218": {
+  "kcal_100": 59.99043977055449,
+  "kcal_serve": 96.08030592734225,
+  "protein_100": 10.6,
+  "protein_serve": 17.0,
+  "serve_g": 160.0,
+  "serves": 4.4
+ },
+ "woolworths:6035200": {
+  "kcal_100": 55.44933078393881,
+  "kcal_serve": 110.89866156787762,
+  "protein_100": 8.3,
+  "protein_serve": 16.6,
+  "serve_g": 200.0,
+  "serves": 4.5
+ },
+ "woolworths:6039183": {
+  "kcal_100": 58.79541108986616,
+  "kcal_serve": 88.19311663479924,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:388712": {
+  "kcal_100": 57.83938814531548,
+  "kcal_serve": 92.49521988527724,
+  "protein_100": 9.6,
+  "protein_serve": 15.4,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6039260": {
+  "kcal_100": 59.27342256214149,
+  "kcal_serve": 88.91013384321224,
+  "protein_100": 10.2,
+  "protein_serve": 15.3,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:795064": {
+  "kcal_100": 59.751434034416825,
+  "kcal_serve": 89.62715105162523,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6039835": {
+  "kcal_100": 59.751434034416825,
+  "kcal_serve": 89.62715105162523,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6064188": {
+  "kcal_100": 59.751434034416825,
+  "kcal_serve": 113.52772466539197,
+  "protein_100": 10.6,
+  "protein_serve": 20.1,
+  "serve_g": 190.0,
+  "serves": 1.0
+ },
+ "woolworths:407550": {
+  "kcal_100": 54.97131931166348,
+  "kcal_serve": 164.91395793499044,
+  "protein_100": 6.0,
+  "protein_serve": 18.0,
+  "serve_g": 300.0,
+  "serves": 3.3
+ },
+ "woolworths:513469": {
+  "kcal_100": 67.63862332695984,
+  "kcal_serve": 202.91586998087953,
+  "protein_100": 6.0,
+  "protein_serve": 18.0,
+  "serve_g": 300.0,
+  "serves": 6.0
+ },
+ "woolworths:104248": {
+  "kcal_100": 68.11663479923519,
+  "kcal_serve": 119.26386233269598,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:105785": {
+  "kcal_100": 68.59464627151051,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:6034229": {
+  "kcal_100": 73.61376673040152,
+  "kcal_serve": 110.42065009560228,
+  "protein_100": 10.2,
+  "protein_serve": 15.3,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:167433": {
+  "kcal_100": 68.59464627151051,
+  "kcal_serve": 119.98087954110898,
+  "protein_100": 11.5,
+  "protein_serve": 20.1,
+  "serve_g": 175.0,
+  "serves": 1.0
+ },
+ "woolworths:6037695": {
+  "kcal_100": 73.61376673040152,
+  "kcal_serve": 110.42065009560228,
+  "protein_100": 10.2,
+  "protein_serve": 15.3,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:794937": {
+  "kcal_100": 62.8585086042065,
+  "kcal_serve": 94.16826003824092,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6035154": {
+  "kcal_100": 75.52581261950286,
+  "kcal_serve": 113.2887189292543,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6092662": {
+  "kcal_100": 75.52581261950286,
+  "kcal_serve": 113.2887189292543,
+  "protein_100": 10.1,
+  "protein_serve": 15.2,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:689557": {
+  "kcal_100": 60.46845124282983,
+  "kcal_serve": 96.79732313575525,
+  "protein_100": 9.6,
+  "protein_serve": 15.4,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6060469": {
+  "kcal_100": 58.79541108986616,
+  "kcal_serve": 94.16826003824092,
+  "protein_100": 9.5,
+  "protein_serve": 15.2,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:6092661": {
+  "kcal_100": 78.1548757170172,
+  "kcal_serve": 117.35181644359464,
+  "protein_100": 10.3,
+  "protein_serve": 15.5,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:388021": {
+  "kcal_100": 58.07839388145315,
+  "kcal_serve": 92.73422562141491,
+  "protein_100": 9.6,
+  "protein_serve": 15.4,
+  "serve_g": 160.0,
+  "serves": 1.0
+ },
+ "woolworths:794967": {
+  "kcal_100": 58.79541108986616,
+  "kcal_serve": 88.19311663479924,
+  "protein_100": 10.0,
+  "protein_serve": 15.0,
+  "serve_g": 150.0,
+  "serves": 1.0
+ },
+ "woolworths:6040827": {
+  "kcal_100": 411.08986615678776,
+  "kcal_serve": 172.56214149139578,
+  "protein_100": 69.7,
+  "protein_serve": 30.0,
+  "serve_g": 42.0,
+  "serves": 17.0
+ },
+ "woolworths:6041662": {
+  "kcal_100": 415.8699808795411,
+  "kcal_serve": 174.23518164435947,
+  "protein_100": 71.7,
+  "protein_serve": 30.1,
+  "serve_g": 42.0,
+  "serves": 17.0
+ },
+ "woolworths:260642": {
+  "kcal_100": 396.7495219885277,
+  "kcal_serve": 130.97514340344168,
+  "protein_100": 75.1,
+  "protein_serve": 24.8,
+  "serve_g": 33.0,
+  "serves": 27.0
+ },
+ "woolworths:239289": {
+  "kcal_100": 0.7170172084130019,
+  "kcal_serve": 3.5850860420650092,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:178289": {
+  "kcal_100": 0.9560229445506692,
+  "kcal_serve": 4.780114722753346,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 500.0,
+  "serves": 1.0
+ },
+ "woolworths:821066": {
+  "kcal_100": 48.2791586998088,
+  "kcal_serve": 180.92734225621413,
+  "protein_100": 8.5,
+  "protein_serve": 31.7,
+  "serve_g": 375.0,
+  "serves": 1.0
+ },
+ "woolworths:232102": {
+  "kcal_100": 394.35946462715106,
+  "kcal_serve": 236.61567877629062,
+  "protein_100": 33.4,
+  "protein_serve": 20.0,
+  "serve_g": 60.0,
+  "serves": 4.0
+ },
+ "woolworths:153164": {
+  "kcal_100": 394.35946462715106,
+  "kcal_serve": 236.61567877629062,
+  "protein_100": 33.4,
+  "protein_serve": 20.0,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:555158": {
+  "kcal_100": 427.8202676864245,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 34.5,
+  "protein_serve": 20.7,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:699980": {
+  "kcal_100": 509.08221797323137,
+  "kcal_serve": 203.63288718929255,
+  "protein_100": 29.1,
+  "protein_serve": 11.6,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:557264": {
+  "kcal_100": 540.1529636711281,
+  "kcal_serve": 216.06118546845124,
+  "protein_100": 25.0,
+  "protein_serve": 10.0,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:869169": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 336.9980879541109,
+  "protein_100": 50.6,
+  "protein_serve": 45.5,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "woolworths:6043697": {
+  "kcal_100": 427.8202676864245,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 34.5,
+  "protein_serve": 20.7,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6015833": {
+  "kcal_100": 537.7629063097514,
+  "kcal_serve": 215.34416826003823,
+  "protein_100": 25.0,
+  "protein_serve": 13.2,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:676994": {
+  "kcal_100": 64.2925430210325,
+  "kcal_serve": 241.39579349904398,
+  "protein_100": 8.3,
+  "protein_serve": 31.1,
+  "serve_g": 375.0,
+  "serves": 1.0
+ },
+ "woolworths:6094157": {
+  "kcal_100": 430.2103250478011,
+  "kcal_serve": 236.13766730401528,
+  "protein_100": 36.8,
+  "protein_serve": 20.2,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:231375": {
+  "kcal_100": 396.7495219885277,
+  "kcal_serve": 238.04971319311662,
+  "protein_100": 33.5,
+  "protein_serve": 20.1,
+  "serve_g": 60.0,
+  "serves": 4.0
+ },
+ "woolworths:275141": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 225.14340344168258,
+  "protein_100": 34.0,
+  "protein_serve": 20.4,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:700014": {
+  "kcal_100": 523.4225621414914,
+  "kcal_serve": 209.36902485659655,
+  "protein_100": 29.0,
+  "protein_serve": 11.6,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:209105": {
+  "kcal_100": 425.43021032504777,
+  "kcal_serve": 246.1759082217973,
+  "protein_100": 26.1,
+  "protein_serve": 15.1,
+  "serve_g": 58.0,
+  "serves": 1.0
+ },
+ "woolworths:153328": {
+  "kcal_100": 525.8126195028681,
+  "kcal_serve": 210.3250478011472,
+  "protein_100": 27.5,
+  "protein_serve": 11.0,
+  "serve_g": 40.0,
+  "serves": 1.0
+ },
+ "woolworths:125193": {
+  "kcal_100": 0.9560229445506692,
+  "kcal_serve": 0.0,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 10.0,
+  "serves": 30.0
+ },
+ "woolworths:869161": {
+  "kcal_100": 375.23900573613764,
+  "kcal_serve": 336.9980879541109,
+  "protein_100": 48.9,
+  "protein_serve": 44.0,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "woolworths:153264": {
+  "kcal_100": 396.7495219885277,
+  "kcal_serve": 238.04971319311662,
+  "protein_100": 33.5,
+  "protein_serve": 20.1,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:6083845": {
+  "kcal_100": 430.2103250478011,
+  "kcal_serve": 235.8986615678776,
+  "protein_100": 36.6,
+  "protein_serve": 20.2,
+  "serve_g": 55.0,
+  "serves": 1.0
+ },
+ "woolworths:687147": {
+  "kcal_100": 427.8202676864245,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 37.0,
+  "protein_serve": 22.2,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:153334": {
+  "kcal_100": 389.5793499043977,
+  "kcal_serve": 233.7476099426386,
+  "protein_100": 33.7,
+  "protein_serve": 20.2,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:13923": {
+  "kcal_100": 385.75525812619503,
+  "kcal_serve": 346.5583173996176,
+  "protein_100": 50.0,
+  "protein_serve": 45.0,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "woolworths:6014750": {
+  "kcal_100": 387.189292543021,
+  "kcal_serve": 348.9483747609942,
+  "protein_100": 49.1,
+  "protein_serve": 44.2,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "woolworths:6014680": {
+  "kcal_100": 427.8202676864245,
+  "kcal_serve": 255.736137667304,
+  "protein_100": 35.4,
+  "protein_serve": 21.3,
+  "serve_g": 60.0,
+  "serves": 1.0
+ },
+ "woolworths:262253": {
+  "kcal_100": 396.7495219885277,
+  "kcal_serve": 178.77629063097513,
+  "protein_100": 66.7,
+  "protein_serve": 30.0,
+  "serve_g": 45.0,
+  "serves": 20.0
+ },
+ "woolworths:97217": {
+  "kcal_100": 413.4799235181644,
+  "kcal_serve": 140.53537284894836,
+  "protein_100": 65.2,
+  "protein_serve": 22.2,
+  "serve_g": 34.0,
+  "serves": 26.0
+ },
+ "woolworths:555091": {
+  "kcal_100": 394.35946462715106,
+  "kcal_serve": 353.7284894837476,
+  "protein_100": 49.0,
+  "protein_serve": 44.1,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "woolworths:73233": {
+  "kcal_100": 0.0,
+  "kcal_serve": 0.0,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 5.0,
+  "serves": 70.0
+ },
+ "woolworths:6065145": {
+  "kcal_100": 0.0,
+  "kcal_serve": 0.0,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 5.0,
+  "serves": 120.0
+ },
+ "woolworths:229702": {
+  "kcal_100": 387.189292543021,
+  "kcal_serve": 123.80497131931166,
+  "protein_100": 71.2,
+  "protein_serve": 22.8,
+  "serve_g": 32.0,
+  "serves": 28.0
+ },
+ "woolworths:648072": {
+  "kcal_100": 64.2925430210325,
+  "kcal_serve": 5.736137667304015,
+  "protein_100": 0.1,
+  "protein_serve": 0.0,
+  "serve_g": 9.0,
+  "serves": 25.0
+ },
+ "woolworths:260704": {
+  "kcal_100": 420.6500956022944,
+  "kcal_serve": 142.92543021032503,
+  "protein_100": 68.1,
+  "protein_serve": 23.2,
+  "serve_g": 34.0,
+  "serves": 26.0
+ },
+ "woolworths:304171": {
+  "kcal_100": 403.9196940726577,
+  "kcal_serve": 133.36520076481835,
+  "protein_100": 77.9,
+  "protein_serve": 25.7,
+  "serve_g": 33.0,
+  "serves": 27.0
+ },
+ "woolworths:6044469": {
+  "kcal_100": 0.0,
+  "kcal_serve": 0.0,
+  "protein_100": 0.0,
+  "protein_serve": 0.0,
+  "serve_g": 6.0,
+  "serves": 70.0
+ },
+ "woolworths:396274": {
+  "kcal_100": 27.48565965583174,
+  "kcal_serve": 2.390057361376673,
+  "protein_100": 0.1,
+  "protein_serve": 0.0,
+  "serve_g": 9.0,
+  "serves": 25.0
+ },
+ "woolworths:262252": {
+  "kcal_100": 399.1395793499044,
+  "kcal_serve": 179.7323135755258,
+  "protein_100": 67.0,
+  "protein_serve": 30.2,
+  "serve_g": 45.0,
+  "serves": 20.0
+ },
+ "woolworths:73232": {
+  "kcal_100": 53.77629063097514,
+  "kcal_serve": 4.780114722753346,
+  "protein_100": 0.1,
+  "protein_serve": 0.0,
+  "serve_g": 9.0,
+  "serves": 25.0
+ },
+ "woolworths:6063969": {
+  "kcal_100": 382.40917782026764,
+  "kcal_serve": 179.7323135755258,
+  "protein_100": 64.1,
+  "protein_serve": 30.1,
+  "serve_g": 47.0,
+  "serves": 19.0
+ },
+ "woolworths:6094471": {
+  "kcal_100": 368.06883365200764,
+  "kcal_serve": 173.2791586998088,
+  "protein_100": 64.1,
+  "protein_serve": 30.1,
+  "serve_g": 47.0,
+  "serves": 19.0
+ },
+ "woolworths:798290": {
+  "kcal_100": 341.7782026768642,
+  "kcal_serve": 308.3173996175908,
+  "protein_100": 50.6,
+  "protein_serve": 45.5,
+  "serve_g": 90.0,
+  "serves": 1.0
+ },
+ "coles:1944192": {
+  "serve_g": 425.0,
+  "serves": 1.0,
+  "kcal_serve": 286.80688336520075,
+  "protein_serve": 30.0,
+  "kcal_100": 67.39961759082217,
+  "protein_100": 7.1
+ },
+ "coles:1054581": {
+  "serve_g": 400.0,
+  "serves": 1.0,
+  "kcal_serve": 272.46653919694074,
+  "protein_serve": 30.0,
+  "kcal_100": 68.11663479923519,
+  "protein_100": 7.5
+ },
+ "coles:1143896": {
+  "serve_g": 230.0,
+  "serves": 1.0,
+  "kcal_serve": 334.6080305927342,
+  "protein_serve": 38.5,
+  "kcal_100": 145.55449330783938,
+  "protein_100": 16.7
+ },
+ "coles:6248519": {
+  "serve_g": 425.0,
+  "serves": 1.0,
+  "kcal_serve": 286.80688336520075,
+  "protein_serve": 30.0,
+  "kcal_100": 67.39961759082217,
+  "protein_100": 7.1
+ },
+ "coles:4764007": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 201.95984703632885,
+  "protein_serve": 15.6,
+  "kcal_100": 336.9980879541109,
+  "protein_100": 25.9
+ },
+ "coles:3905307": {
+  "serve_g": 425.0,
+  "serves": 1.0,
+  "kcal_serve": 253.34608030592733,
+  "protein_serve": 30.0,
+  "kcal_100": 59.512428298279154,
+  "protein_100": 7.1
+ },
+ "coles:4763955": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 202.4378585086042,
+  "protein_serve": 16.8,
+  "kcal_100": 336.9980879541109,
+  "protein_100": 27.9
+ },
+ "coles:4382951": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 211.75908221797323,
+  "protein_serve": 15.5,
+  "kcal_100": 353.7284894837476,
+  "protein_100": 25.8
+ },
+ "coles:5078118": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 208.8910133843212,
+  "protein_serve": 15.1,
+  "kcal_100": 348.9483747609942,
+  "protein_100": 25.2
+ },
+ "coles:2898818": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 204.82791586998087,
+  "protein_serve": 19.2,
+  "kcal_100": 341.7782026768642,
+  "protein_100": 32.0
+ },
+ "coles:2507320": {
+  "serve_g": 90.0,
+  "serves": 1.0,
+  "kcal_serve": 336.9980879541109,
+  "protein_serve": 45.0,
+  "kcal_100": 375.23900573613764,
+  "protein_100": 50.0
+ },
+ "coles:3125840": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 203.8718929254302,
+  "protein_serve": 18.2,
+  "kcal_100": 339.3881453154876,
+  "protein_100": 30.3
+ },
+ "coles:4292430": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 236.37667304015295,
+  "protein_serve": 20.1,
+  "kcal_100": 394.35946462715106,
+  "protein_100": 33.6
+ },
+ "coles:3398650": {
+  "serve_g": 40.0,
+  "serves": 1.0,
+  "kcal_serve": 203.39388145315488,
+  "protein_serve": 11.6,
+  "kcal_100": 509.08221797323137,
+  "protein_100": 29.1
+ },
+ "coles:5990522": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 211.52007648183556,
+  "protein_serve": 15.6,
+  "kcal_100": 353.7284894837476,
+  "protein_100": 26.0
+ },
+ "coles:6040507": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 224.66539196940727,
+  "protein_serve": 20.4,
+  "kcal_100": 375.23900573613764,
+  "protein_100": 34.0
+ },
+ "coles:2898807": {
+  "serve_g": 60.0,
+  "serves": 1.0,
+  "kcal_serve": 203.63288718929255,
+  "protein_serve": 18.6,
+  "kcal_100": 339.3881453154876,
+  "protein_100": 31.0
+ },
+ "coles:3148686": {
+  "serve_g": 375.0,
+  "serves": 1.0,
+  "kcal_serve": 241.39579349904398,
+  "protein_serve": 31.0,
+  "kcal_100": 64.2925430210325,
+  "protein_100": 8.3
+ },
+ "coles:4312832": {
+  "serve_g": 50.0,
+  "serves": 9.0,
+  "kcal_serve": 206.7399617590822,
+  "protein_serve": 8.3,
+  "kcal_100": 413.4799235181644,
+  "protein_100": 16.6
+ },
+ "coles:4295697": {
+  "serve_g": 42.0,
+  "serves": 1.0,
+  "kcal_serve": 199.80879541108985,
+  "protein_serve": 11.0,
+  "kcal_100": 475.6214149139579,
+  "protein_100": 27.0
+ },
+ "coles:5077363": {
+  "serve_g": 40.0,
+  "serves": 1.0,
+  "kcal_serve": 209.8470363288719,
+  "protein_serve": 11.4,
+  "kcal_100": 525.8126195028681,
+  "protein_100": 28.6
+ },
+ "coles:5288482": {
+  "serve_g": 50.0,
+  "serves": 9.0,
+  "kcal_serve": 191.20458891013382,
+  "protein_serve": 8.1,
+  "kcal_100": 382.40917782026764,
+  "protein_100": 16.2
+ },
+ "coles:3014001": {
+  "serve_g": 40.0,
+  "serves": 1.0,
+  "kcal_serve": 169.6940726577438,
+  "protein_serve": 10.1,
+  "kcal_100": 420.6500956022944,
+  "protein_100": 25.3
+ },
+ "cwsku:144166": "2727532",
+ "cwsku:91355": "2683950",
+ "cwsku:91340": "2683955",
+ "cwsku:93125": "2683967",
+ "cwsku:91345": "2683941",
+ "cwsku:150902": "2730606",
+ "cwsku:147559": "2728743",
+ "cwsku:139032": "2724108",
+ "cwsku:137249": "2723173",
+ "cwsku:74330": "2650287",
+ "cwsku:101103": "2693417",
+ "cwsku:147553": "2728744",
+ "cwsku:130702": "2716837",
+ "cwsku:150896": "2730600",
+ "cwsku:99577": null,
+ "cwsku:79763": "2662648",
+ "cwsku:98677": "2673642",
+ "cwsku:149476": "2727140",
+ "cwsku:74331": "2650294",
+ "cwsku:98676": "2679430",
+ "cwsku:141495": "2725699",
+ "cwsku:111310": "2701258",
+ "cwsku:145732": null,
+ "cwsku:117987": "2708426",
+ "cwsku:109084": "2699447",
+ "cwsku:150866": "8006942",
+ "cwsku:74332": "2650295",
+ "cwsku:120402": "2711109",
+ "cwsku:109083": "2699443",
+ "cwsku:109077": "2699448",
+ "cwsku:109076": "2699445",
+ "cwsku:147556": "2728740",
+ "cwsku:147545": "2728731",
+ "cwsku:139034": "2724110",
+ "cwsku:150487": "2730285",
+ "cwsku:147552": "2728736",
+ "cwsku:91366": "2683968",
+ "cwsku:100854": "2692965",
+ "cwsku:150900": "2730604",
+ "cwsku:120619": "2711416",
+ "cwsku:91338": "2683953",
+ "cwsku:137251": "2723175",
+ "cwsku:133671": "2718497",
+ "cwsku:147547": "2728728",
+ "cwsku:141494": "2725700",
+ "cwsku:111311": "2701256",
+ "cwsku:100856": "2692966",
+ "cwsku:147546": "2728735",
+ "cwsku:139033": "2724109",
+ "cwsku:109082": "2699449",
+ "cwsku:141497": "2725703",
+ "cwsku:137253": null,
+ "cwsku:144171": "2727535",
+ "cwsku:147543": "2728730",
+ "cwsku:120400": "2711113",
+ "cwsku:150897": "2730601",
+ "cwsku:147544": "2728733",
+ "cwsku:91354": "2683949",
+ "cwsku:147549": "2728729",
+ "cwsku:91352": "2683929",
+ "cwsku:101969": "2694176",
+ "cwsku:150484": "2730276",
+ "cwsku:91351": "2683931",
+ "cwsku:148007": "2728896",
+ "cwsku:140894": null,
+ "cwsku:93677": "2662491",
+ "cwsku:78864": "2614580",
+ "cwsku:150494": "2730296",
+ "cwsku:111303": null,
+ "cwsku:141498": "2725704",
+ "cwsku:72683": "2647827",
+ "cwsku:147747": null,
+ "cwsku:150564": "8006865",
+ "cwsku:142307": "8003599",
+ "cwsku:150502": "2730293",
+ "cwsku:93667": "2662721",
+ "cwsku:117988": "2708427",
+ "cwsku:92145": "2686278",
+ "cwsku:93668": "2662719",
+ "cwsku:91346": "2683937",
+ "cwsku:64819": "2622358",
+ "cwsku:118354": "2708731",
+ "cwsku:142295": null,
+ "cwsku:147380": "8005817",
+ "cwsku:81993": "2669367",
+ "cwsku:154570": "8008423",
+ "cwsku:123143": "2713912",
+ "cwsku:142296": null,
+ "cwsku:150492": "2730292",
+ "cwsku:148055": "2729032",
+ "cwsku:151141": "8007080",
+ "cwsku:147558": "2728742",
+ "cwsku:150203": "2730112",
+ "cwsku:83095": "2671321",
+ "cwsku:142867": "8003872",
+ "cwsku:136123": "2674509",
+ "cwsku:131808": "2717672",
+ "cwsku:137976": "2723743",
+ "cwsku:82429": "2659561",
+ "cwsku:93626": "2662535",
+ "cwsku:93608": "2662539",
+ "cwsku:142301": null,
+ "cwsku:150482": "2730284",
+ "cwsku:100005": "2692353",
+ "cwsku:149232": "2729415",
+ "cwsku:100497": "2690304",
+ "cwsku:129868": null,
+ "cwsku:119025": "2709682",
+ "cwsku:135972": "2719760",
+ "cwsku:78862": null,
+ "cwsku:131626": "2717511",
+ "cwsku:136097": "2720032",
+ "cwsku:142871": "8003876",
+ "cwsku:83094": "2671320",
+ "cwsku:116023": "2706890",
+ "cwsku:145352": "8004782",
+ "cwsku:142291": "2726108",
+ "cwsku:116024": "2706889",
+ "cwsku:117503": "2708029",
+ "cwsku:59348": "2599622",
+ "cwsku:95104": "2689627",
+ "cwsku:80061": "2666999",
+ "cwsku:154572": null,
+ "cwsku:111318": "2701276",
+ "cwsku:120617": "2711417",
+ "cwsku:109203": null,
+ "cwsku:142304": "2726121",
+ "cwsku:147748": null,
+ "cwsku:150495": "2730273",
+ "cwsku:141492": "2725702",
+ "cwsku:144192": "8004258",
+ "cwsku:78858": "2608595",
+ "cwsku:147978": "8006160",
+ "cwsku:93126": "2683969",
+ "cwsku:93628": "2662533",
+ "cwsku:153854": null,
+ "cwsku:93612": "2662503",
+ "cwsku:123392": "2714230",
+ "cwsku:154563": "8008416",
+ "cwsku:142862": "8003867",
+ "cwsku:136143": "2720071",
+ "cwsku:147807": "2728861",
+ "cwsku:109206": "2699392",
+ "cwsku:142866": "8003871",
+ "cwsku:93622": "2662497",
+ "cwsku:109215": "2699396",
+ "cwsku:144163": "2727530",
+ "cwsku:55196": "2494015",
+ "cwsku:93625": "2662536",
+ "cwsku:131493": "2717377",
+ "cwsku:59359": "2599573",
+ "cwsku:100495": "2690306",
+ "cwsku:142285": "2726102",
+ "cwsku:149700": "2729845",
+ "cwsku:136141": null,
+ "cwsku:141496": "2725701",
+ "cwsku:137256": "2723180",
+ "cwsku:59358": "2599571",
+ "cwsku:79762": "2662647",
+ "cwsku:78879": null,
+ "cwsku:138059": "2717097",
+ "cwsku:120535": "2708277",
+ "cwsku:99581": "2691886",
+ "cwsku:93619": "2662542",
+ "cwsku:93679": "2662475",
+ "cwsku:154564": "8008417",
+ "cwsku:150565": "8006866",
+ "cwsku:123390": "2714227",
+ "cwsku:78886": null,
+ "cwsku:154074": "2732760",
+ "cwsku:108993": "2699286",
+ "cwsku:64818": "2622357",
+ "cwsku:142315": "8003607",
+ "cwsku:102393": "2694904",
+ "cwsku:137252": "2723179",
+ "cwsku:91367": "2683914",
+ "cwsku:90541": null,
+ "cwsku:118237": "2708626",
+ "cwsku:147581": null,
+ "cwsku:142306": "2726123",
+ "cwsku:150493": "2730294",
+ "cwsku:150481": "2730281",
+ "cwsku:78882": null,
+ "cwsku:91360": "2683920",
+ "cwsku:59356": "2599570",
+ "cwsku:153529": "2732016",
+ "cwsku:82940": "2670976",
+ "cwsku:93638": "2662492",
+ "cwsku:142300": null,
+ "cwsku:93680": "2662481",
+ "cwsku:154575": null,
+ "cwsku:152403": "2731409",
+ "cwsku:137250": "2723178",
+ "cwsku:151732": "2731009",
+ "cwsku:120399": "2711108",
+ "cwsku:142309": "8003601",
+ "cwsku:87403": null,
+ "cwsku:91343": "2683932",
+ "cwsku:146942": null,
+ "cwsku:78863": null,
+ "cwsku:150478": "2730274",
+ "cwsku:93662": "2662486",
+ "cwsku:118236": "2708625",
+ "cwsku:82946": "2670982",
+ "cwsku:87410": "2678695",
+ "cwsku:90330": null,
+ "cwsku:132239": "2712869",
+ "cwsku:138628": "8002507",
+ "cwsku:142870": "8003875",
+ "cwsku:117989": "2708428",
+ "cwsku:151330": "8007126",
+ "cwsku:150491": "2730290",
+ "cwsku:136140": null,
+ "cwsku:111302": null,
+ "cwsku:152310": "2731162",
+ "cwsku:154076": "2732762",
+ "cwsku:146950": null,
+ "cwsku:142289": null,
+ "cwsku:111317": null,
+ "cwsku:142287": "2726107",
+ "cwsku:111301": null,
+ "cwsku:78875": "2614577",
+ "cwsku:150486": "2730282",
+ "cwsku:78881": null,
+ "cwsku:93665": "2669841",
+ "cwsku:93654": "2662480",
+ "cwsku:93648": "2664024",
+ "cwsku:153527": "2732014",
+ "cwsku:152783": "2729029",
+ "cwsku:91359": "2683919",
+ "cwsku:93661": "2662474",
+ "cwsku:148058": "2729031",
+ "cwsku:145384": "8004790",
+ "cwsku:80551": "2667862",
+ "cwsku:93646": "2662508",
+ "cwsku:142303": "2726118",
+ "cwsku:110275": "2700085",
+ "cwsku:93669": "2662720",
+ "cwsku:129867": null,
+ "cwsku:93649": "2662485",
+ "cwsku:150898": "2730602",
+ "cwsku:153858": "2715227",
+ "cwsku:131497": null,
+ "cwsku:129866": "2715991",
+ "cwsku:146943": null,
+ "cwsku:130703": "2716812",
+ "cwsku:136096": "2720031",
+ "cwsku:106004": "2696892",
+ "cwsku:142288": "2726112",
+ "cwsku:150477": "2730272",
+ "cwsku:93623": "2662496",
+ "cwsku:118355": "2708732",
+ "cwsku:74329": "2650286",
+ "cwsku:131627": "2717509",
+ "cwsku:150479": "2730275",
+ "cwsku:150489": "2730297",
+ "cwsku:62241": "2608675",
+ "cwsku:131494": "2717375",
+ "cwsku:132241": "2712870",
+ "cwsku:93670": "2662472",
+ "cwsku:120534": "2708278",
+ "cwsku:111316": "2701278",
+ "cwsku:109628": "2700008",
+ "cwsku:142884": "8003889",
+ "cwsku:111906": "2701630",
+ "cwsku:65387": "2619978",
+ "cwsku:76851": "2657714",
+ "cwsku:147749": null,
+ "cwsku:150904": "2730608",
+ "cwsku:93124": null,
+ "cwsku:147550": "2728732",
+ "cwsku:136149": null,
+ "cwsku:136801": "2722910",
+ "cwsku:111304": null,
+ "cwsku:92670": "2494013",
+ "cwsku:123388": "2714228",
+ "cwsku:123384": "2714229",
+ "cwsku:87404": null,
+ "cwsku:142879": "8003884",
+ "cwsku:59361": "2599574",
+ "cwsku:90607": "2679940",
+ "cwsku:146158": null,
+ "cwsku:142302": "2726114",
+ "cwsku:142298": null,
+ "cwsku:150901": "2730605",
+ "cwsku:101967": "2694175",
+ "cwsku:116981": "2707712",
+ "cwsku:142874": "8003879",
+ "cwsku:93639": "2664038",
+ "cwsku:142316": "8003608",
+ "cwsku:142320": "8003612",
+ "cwsku:95103": "2689625",
+ "cwsku:93647": "2664022",
+ "cwsku:142868": "8003873",
+ "cwsku:116980": null,
+ "cwsku:142873": "8003878",
+ "cwsku:100496": "2690305",
+ "cwsku:137247": "2723132",
+ "cwsku:93663": "2664023",
+ "cwsku:147381": "8005818",
+ "cwsku:147770": null,
+ "cwsku:147554": "2728739",
+ "cwsku:65392": "2619980",
+ "cwsku:108992": "2699285",
+ "cwsku:62726": "2614190",
+ "cwsku:88905": "2680609",
+ "cwsku:148054": "2729028",
+ "cwsku:65390": "2619982",
+ "cwsku:92146": "2686276",
+ "cwsku:109208": "2699394",
+ "cwsku:119024": "2709683",
+ "cwsku:78857": "2608596",
+ "cwsku:154576": null,
+ "cwsku:131805": "2717660",
+ "cwsku:147378": "8005815",
+ "cwsku:59345": "2599619",
+ "cwsku:150480": "2730278",
+ "cwsku:110979": "2700866",
+ "cwsku:83384": "2670791",
+ "cwsku:136147": null,
+ "cwsku:93635": "2662500",
+ "cwsku:93657": "2662724",
+ "cwsku:154565": "8008418",
+ "cwsku:109078": "2699442",
+ "cwsku:146432": null,
+ "cwsku:152797": "8007736",
+ "cwsku:93676": "2662493",
+ "cwsku:99986": "2692356",
+ "cwsku:136142": "2720077",
+ "cwsku:148085": "8006179",
+ "cwsku:144155": "8004257",
+ "cwsku:152309": "2731161",
+ "cwsku:80060": "2666998",
+ "cwsku:78880": "2608686",
+ "cwsku:147806": "2728862",
+ "cwsku:147741": "8006027",
+ "cwsku:111905": "2701643",
+ "cwsku:132243": "2712872",
+ "cwsku:151258": "8007107",
+ "cwsku:93613": "2662502",
+ "cwsku:81992": "2669368",
+ "cwsku:93678": "2662487",
+ "cwsku:139608": "8002756",
+ "cwsku:109632": "2700000",
+ "cwsku:81996": "2635708",
+ "cwsku:136681": "2699628",
+ "cwsku:136148": null,
+ "cwsku:148082": "8006176",
+ "cwsku:151661": "2680613",
+ "cwsku:93645": "2662510",
+ "cwsku:137972": null,
+ "cwsku:148008": "2728900",
+ "cwsku:142311": "8003603",
+ "cwsku:152177": "8007541",
+ "cwsku:59349": "2599623",
+ "cwsku:123142": "2713913",
+ "cwsku:142887": "8003892",
+ "cwsku:150490": "2730287",
+ "cwsku:150496": "2730277",
+ "cwsku:69981": "2640797",
+ "cwsku:150500": null,
+ "cwsku:80550": "2667863",
+ "cwsku:111907": "2701644",
+ "cwsku:142872": "8003877",
+ "cwsku:109200": null,
+ "cwsku:154075": "2732761",
+ "cwsku:109081": "2699444",
+ "cwsku:151733": "2731010",
+ "cwsku:89184": "2681077",
+ "cwsku:91349": "2683945",
+ "cwsku:119029": "2709685",
+ "cwsku:91341": "2683954",
+ "cwsku:59398": "2599589",
+ "cwsku:153528": "2732015",
+ "cwsku:93123": "2687657",
+ "cwsku:154566": "8008419",
+ "cwsku:106095": null,
+ "cwsku:91353": "2683915",
+ "cwsku:111305": null,
+ "cwsku:150485": "2730279",
+ "cwsku:152180": "8007544",
+ "cwsku:92147": "2686279",
+ "cwsku:132240": "2712868",
+ "cwsku:149231": "2729417",
+ "cwsku:93627": "2662534",
+ "cwsku:82431": "2659563",
+ "cwsku:150503": "2730295",
+ "cwsku:59399": "2599590",
+ "cwsku:150483": "2730271",
+ "cwsku:100006": null,
+ "cwsku:106005": "2696893",
+ "cwsku:147551": "2728734",
+ "cwsku:93671": "2662498",
+ "cwsku:93607": "2664025",
+ "cwsku:147032": "2728396",
+ "cwsku:93641": "2662512",
+ "cwsku:100498": "2690303",
+ "cwsku:90608": "2679939",
+ "cwsku:132306": "2718021",
+ "cwsku:149230": "2729418",
+ "cwsku:76850": "2657715",
+ "cwsku:93636": "2662499",
+ "cwsku:147757": null,
+ "cwsku:83096": "2671319",
+ "cwsku:78870": "2614581",
+ "cwsku:88817": "2680571",
+ "cwsku:150501": null,
+ "cwsku:151709": null,
+ "cwsku:135087": "2715064",
+ "cwsku:146944": null,
+ "cwsku:136146": null,
+ "cwsku:142305": "2726119",
+ "cwsku:108994": "2699287",
+ "cwsku:78867": "2608677",
+ "cwsku:120618": "2711418",
+ "cwsku:80548": "2667864",
+ "cwsku:131809": null,
+ "cwsku:151257": "8007106",
+ "cwsku:78859": "2608599",
+ "cwsku:150899": "2730603",
+ "cwsku:137974": null,
+ "cwsku:150499": null,
+ "cwsku:145731": null,
+ "cwsku:135971": null,
+ "cwsku:62725": "2614189",
+ "cwsku:116979": "2707713",
+ "cwsku:149228": "2729416",
+ "cwsku:101102": null,
+ "cwsku:93642": "2662509",
+ "cwsku:142297": null,
+ "cwsku:92671": "2508552",
+ "cwsku:93672": "2662532",
+ "cwsku:101178": "2691273",
+ "cwsku:152179": "8007543",
+ "cwsku:93655": "2662723",
+ "cwsku:135970": "2719759",
+ "cwsku:137973": "2723745",
+ "cwsku:101104": null,
+ "cwsku:135088": "2715065",
+ "cwsku:150497": "2730280",
+ "cwsku:78860": "2608583",
+ "cwsku:120345": "2711232",
+ "cwsku:150889": null,
+ "cwsku:134912": "2718864",
+ "cwsku:142095": "8003562",
+ "cwsku:152176": "8007540",
+ "cwsku:93681": "2662476",
+ "cwsku:150488": "2730288",
+ "cwsku:144164": "2727533",
+ "cwsku:152178": "8007542",
+ "cwsku:149477": "2727141",
+ "cwsku:93640": "2662513",
+ "cwsku:90329": null,
+ "cwsku:118232": "2708629",
+ "cwsku:147555": "2728738",
+ "cwsku:93653": "2662479",
+ "cwsku:78869": "2608681",
+ "cwsku:93624": "2662495",
+ "cwsku:132242": "2712871",
+ "cwsku:93674": "2662540",
+ "cwsku:142880": "8003885",
+ "cwsku:151730": "2731007",
+ "cwsku:91348": "2683948",
+ "cwsku:147548": "2728737",
+ "cwsku:152250": "2731160",
+ "cwsku:93644": "2662511",
+ "cwsku:92149": "2686277",
+ "cwsku:142886": "8003891",
+ "cwsku:109631": "2699999",
+ "cwsku:152181": "8007545",
+ "cwsku:150498": null,
+ "cwsku:109079": "2699446",
+ "cwsku:144711": "8004532",
+ "cwsku:78878": "2608688",
+ "cwsku:110280": "2700084",
+ "cwsku:147224": "8005728",
+ "cwsku:100865": "2693205",
+ "cwsku:65384": "2618702",
+ "cwsku:119027": "2709680",
+ "cwsku:147977": "8006159",
+ "cwsku:82436": "2659566",
+ "cwsku:120344": "2711230",
+ "cwsku:131807": "2717675",
+ "cwsku:149573": "2729710",
+ "cwsku:82430": "2659562",
+ "cwsku:144165": "2727529",
+ "cwsku:152784": "2729027",
+ "cwsku:147557": "2728741",
+ "cwsku:147223": "8005727",
+ "cwsku:80063": "2667001",
+ "cwsku:88909": "2680616",
+ "cwsku:93637": "2662494",
+ "cwsku:140494": "2725229",
+ "cwsku:152249": "2731159",
+ "cwsku:120536": "2708279",
+ "cwsku:93664": "2664026",
+ "cwsku:154316": "8008328",
+ "cwsku:91339": "2683951",
+ "cwsku:142869": "8003874",
+ "cwsku:148057": "2729030",
+ "cwsku:151712": "2730990",
+ "cwsku:93621": "2662473",
+ "cwsku:93620": "2662541",
+ "cwsku:146941": null,
+ "cwsku:90328": null,
+ "cwsku:150903": null,
+ "cwsku:136800": "2722909",
+ "cwsku:100003": "2692349",
+ "cwsku:106469": "2697300",
+ "cwsku:120401": "2711118",
+ "cwsku:87409": null,
+ "cwsku:124197": "2714848",
+ "cwsku:109629": "2700006",
+ "cwsku:78861": "2608598",
+ "cwsku:87406": "2678693",
+ "cwsku:108991": "2699284",
+ "cwsku:137975": null,
+ "cwsku:91363": "2683966",
+ "cwsku:111908": "2701645",
+ "cwsku:118353": null,
+ "cwsku:142885": "8003890",
+ "cwsku:59346": "2599620",
+ "cwsku:91344": "2683934",
+ "cwsku:146952": null,
+ "cwsku:93634": "2662501",
+ "cwsku:131496": null,
+ "cwsku:151260": "8007109",
+ "cwsku:142290": "2726105",
+ "cwsku:154736": "8008475",
+ "cwsku:154317": "8008329",
+ "cwsku:139133": "8002651",
+ "cwsku:140855": "8003169",
+ "cwsku:142888": "8003893",
+ "cwsku:153695": "8008160",
+ "cwsku:142319": "8003611",
+ "cwsku:150888": null,
+ "cwsku:93656": "2662722",
+ "cwsku:147379": "8005816",
+ "cwsku:151710": "2730988",
+ "cwsku:151329": "8007125",
+ "cwsku:142318": "8003610",
+ "cwsku:151727": "2731004",
+ "cwsku:151098": "8007057",
+ "cwsku:146433": null,
+ "cwsku:146945": null,
+ "cwsku:151713": "2730991",
+ "cwsku:147743": null,
+ "cwsku:109630": "2700007",
+ "cwsku:93643": "2664039",
+ "cwsku:150887": null,
+ "cwsku:139131": "8002649",
+ "cwsku:148083": "8006177",
+ "cwsku:150890": null,
+ "cwsku:93633": "2664037",
+ "cwsku:147742": null,
+ "cwsku:152308": "2689626",
+ "cwsku:120346": "2711231",
+ "cwsku:89185": "2681078",
+ "cwsku:154314": "8008326",
+ "cwsku:148084": "8006178",
+ "cwsku:139137": "8002655",
+ "cwsku:137248": null,
+ "cwsku:151729": "2731006",
+ "cwsku:142317": "8003609",
+ "cwsku:154315": "8008327",
+ "cwsku:88910": "2680617",
+ "cwsku:146430": null,
+ "cwsku:93614": "2662543",
+ "cwsku:146434": null,
+ "cwsku:142314": "8003606",
+ "cwsku:146157": null,
+ "cwsku:146951": null,
+ "cwsku:109211": "2699395",
+ "cwsku:142864": "8003869",
+ "cwsku:142312": "8003604",
+ "cwsku:152798": "8007737",
+ "cwsku:153097": null,
+ "cwsku:87405": null,
+ "cwsku:148086": "8006180",
+ "cwsku:142313": "8003605",
+ "cwsku:151728": "2731005",
+ "cwsku:78865": "2608679",
+ "cwsku:135089": "2715066",
+ "cwsku:142883": "8003888",
+ "cwsku:151734": "2731011",
+ "cwsku:154571": "8008424",
+ "cwsku:154313": "8008325",
+ "cwsku:145381": null,
+ "cwsku:147769": null,
+ "cwsku:142876": "8003881",
+ "cwsku:142299": null,
+ "cwsku:151731": "2731008",
+ "cwsku:146832": null,
+ "cwsku:152234": "8007594",
+ "cwsku:151259": "8007108",
+ "cwsku:151708": null,
+ "cwsku:151711": "2730989",
+ "cwsku:142308": "8003600",
+ "cwsku:146431": null,
+ "cwsku:142865": "8003870",
+ "cwsku:142875": "8003880",
+ "cwsku:139125": "8002643",
+ "cwsku:139134": "8002652",
+ "cwsku:142878": "8003883",
+ "cwsku:111123": "2700425",
+ "cwsku:139141": "8002659",
+ "cwsku:142877": "8003882",
+ "cwsku:153997": "8008229",
+ "cwsku:121701": "2623389-121701",
+ "cwsku:139129": "8002647",
+ "cwsku:63306": "2489622-63306",
+ "woolworths:768721": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:6028961": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:96484": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:6043930": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:37792": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:909784": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:909276": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:6028303": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:6026787": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:6028331": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1125895865": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271265": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271999": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271775": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271303": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122272213": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271493": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122269301": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122271861": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1122272217": {
+  "_none_since": "2026-11-29T10:14+00:00"
+ },
+ "woolworths:1125895869": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1127537327": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272459": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1130284781": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272259": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1130284777": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1124541475": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173939": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122174015": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173155": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173139": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122171959": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122174007": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272035": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122171963": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1124541759": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1123912225": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173143": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173117": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122172959": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1126448385": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173945": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173109": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1123912227": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1130373487": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122171857": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272521": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1126448391": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1123912377": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1126448371": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173385": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122271901": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173427": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173383": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1128343169": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122271991": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122171613": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272493": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122172263": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1124541499": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122271993": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122272201": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122271163": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122269283": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173131": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1126650309": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1129517225": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122173351": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1122172691": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1128343225": {
+  "_none_since": "2026-11-29T10:15+00:00"
+ },
+ "woolworths:1130373411": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125895873": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122271963": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343175": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122171555": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343229": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122171557": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122271171": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122173421": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1123912371": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122717521": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1123912367": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122173409": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122172679": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343139": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122173429": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122173415": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122173423": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1130373401": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122172493": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1130373429": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125895881": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1141569622": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1141569630": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1141569628": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1141569624": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1141569626": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1120738508": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122346777": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343121": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343095": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1134803664": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1136843322": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1120738518": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1128343129": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135551722": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1137188446": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135553780": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135553784": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1137188448": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135551724": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135551720": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1135553782": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:6093933": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:6094072": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122271741": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122506049": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122718107": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125674337": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125674313": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1122719675": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125674311": {
+  "_none_since": "2026-11-29T10:16+00:00"
+ },
+ "woolworths:1125674319": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:387025": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:6077284": {
+  "kcal_100": 535.3728489483748,
+  "kcal_serve": 107.07456978967495,
+  "protein_100": 30.0,
+  "protein_serve": 6.0,
+  "serve_g": 20.0,
+  "serves": 19.0
+ },
+ "woolworths:1122172683": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1130373389": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1122172215": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:6081325": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1130347879": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1116310485": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1130336235": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1130336237": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1122169229": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1122169253": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1125359401": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1114915895": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569902": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569966": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569910": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569954": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569900": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569920": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569924": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569934": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569938": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569940": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569962": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569914": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569926": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569948": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569952": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569906": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569912": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569928": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569942": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569956": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569958": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569916": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569930": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569950": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569964": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569922": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569936": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569904": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569898": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569908": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569918": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569946": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569960": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569896": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1141569932": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1112003095": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1112010509": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1125326953": {
+  "_none_since": "2026-11-29T10:17+00:00"
+ },
+ "woolworths:1125447647": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122271183": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1124503228": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1125447569": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1110806939": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122271233": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1116746798": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1116747102": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546934": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546940": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1128152777": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1126341809": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546958": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546960": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546962": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546964": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1118912108": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546930": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122173847": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546936": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1116746802": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1132221042": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546944": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546946": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546948": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546952": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122271961": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122272475": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546968": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546974": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1126341815": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1113595839": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1124541593": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1132221102": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546938": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546966": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1119683826": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1128152601": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1118912920": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546950": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546972": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1141546970": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1142369910": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1122271151": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1142369918": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1125895871": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1130284839": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1130284873": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1139723844": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1116746566": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1142369946": {
+  "_none_since": "2026-11-29T10:18+00:00"
+ },
+ "woolworths:1142369948": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369962": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369970": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369974": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1118912060": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1135240986": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1124541715": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369920": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369950": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1142369984": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1129517255": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1126224477": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1114916105": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1114916051": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1114916111": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1122271293": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1125895827": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1122272603": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:919534": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:6082880": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:6094196": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:919583": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:73242": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1118912014": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1128187261": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1118104327": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1118912012": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1132554859": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1132554853": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1129870083": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1120673265": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1122172923": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1122718135": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1109415647": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1095348217": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1123648111": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "woolworths:1127349385": {
+  "_none_since": "2026-11-29T10:19+00:00"
+ },
+ "coles:1143900": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:1093040": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:1750913": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:4315091": {
+  "serve_g": 70.0,
+  "serves": 6.0,
+  "kcal_serve": 171.60611854684512,
+  "protein_serve": 13.6,
+  "kcal_100": 246.1759082217973,
+  "protein_100": 19.4
+ },
+ "coles:2129482": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:4289763": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:3022961": {
+  "_none_since": "2026-11-29T10:20+00:00"
+ },
+ "coles:3125148": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:2795542": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:3786900": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:4963047": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:3470500": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:5577628": {
+  "serve_g": 40.0,
+  "serves": 5.0,
+  "kcal_serve": 190.0095602294455,
+  "protein_serve": 10.4,
+  "kcal_100": 475.6214149139579,
+  "protein_100": 25.9
+ },
+ "coles:5077691": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:5077647": {
+  "_none_since": "2026-11-29T10:21+00:00"
+ },
+ "coles:2946659": {
+  "_none_since": "2026-11-29T10:22+00:00"
+ },
+ "coles:3990893": {
+  "_none_since": "2026-11-29T10:22+00:00"
+ },
+ "coles:1992050": {
+  "serve_g": 27.5,
+  "serves": 14.0,
+  "kcal_serve": 91.06118546845124,
+  "protein_serve": 11.1,
+  "kcal_100": 332.2179732313575,
+  "protein_100": 40.4
+ },
+ "coles:1992027": {
+  "_none_since": "2026-11-29T10:22+00:00"
+ },
+ "coles:1992060": {
+  "serve_g": 27.5,
+  "serves": 14.0,
+  "kcal_serve": 86.52007648183556,
+  "protein_serve": 10.4,
+  "kcal_100": 315.4875717017208,
+  "protein_100": 37.6
+ },
+ "coles:1142011": {
+  "serve_g": 162.5,
+  "serves": 2.0,
+  "kcal_serve": 274.8565965583174,
+  "protein_serve": 25.4,
+  "kcal_100": 169.6940726577438,
+  "protein_100": 15.6
+ },
+ "coles:4299519": {
+  "serve_g": 50.0,
+  "serves": 1.0,
+  "kcal_serve": 223.47036328871891,
+  "protein_serve": 11.0,
+  "kcal_100": 446.7017208413002,
+  "protein_100": 22.0
+ },
+ "coles:3926679": {
+  "serve_g": 59.0,
+  "serves": 1.0,
+  "kcal_serve": 235.65965583173994,
+  "protein_serve": 15.0,
+  "kcal_100": 420.6500956022944,
+  "protein_100": 26.0
+ },
+ "coles:4312821": {
+  "serve_g": 50.0,
+  "serves": 9.0,
+  "kcal_serve": 197.17973231357553,
+  "protein_serve": 8.0,
+  "kcal_100": 394.35946462715106,
+  "protein_100": 16.0
+ },
+ "coles:3907335": {
+  "serve_g": 425.0,
+  "serves": 1.0,
+  "kcal_serve": 250.95602294455065,
+  "protein_serve": 30.0,
+  "kcal_100": 59.03441682600382,
+  "protein_100": 7.1
+ },
+ "coles:4989379": {
+  "serve_g": 180.0,
+  "serves": 1.0,
+  "kcal_serve": 272.46653919694074,
+  "protein_serve": 6.8,
+  "kcal_100": 150.5736137667304,
+  "protein_100": 3.8
+ },
+ "coles:4299563": {
+  "serve_g": 50.0,
+  "serves": 1.0,
+  "kcal_serve": 220.84130019120457,
+  "protein_serve": 11.0,
+  "kcal_100": 441.92160611854683,
+  "protein_100": 22.0
+ },
+ "coles:6360428": {
+  "serve_g": 40.0,
+  "serves": 4.0,
+  "kcal_serve": 151.05162523900572,
+  "protein_serve": 10.9,
+  "kcal_100": 377.62906309751435,
+  "protein_100": 27.4
+ },
+ "coles:6499610": {
+  "serve_g": 40.0,
+  "serves": 4.0,
+  "kcal_serve": 151.52963671128106,
+  "protein_serve": 10.8,
+  "kcal_100": 377.62906309751435,
+  "protein_100": 26.9
+ },
+ "coles:6360439": {
+  "serve_g": 40.0,
+  "serves": 4.0,
+  "kcal_serve": 151.52963671128106,
+  "protein_serve": 10.8,
+  "kcal_100": 377.62906309751435,
+  "protein_100": 26.9
+ },
+ "coles:6040642": {
+  "serve_g": 32.0,
+  "serves": 28.0,
+  "kcal_serve": 123.80497131931166,
+  "protein_serve": 22.8,
+  "kcal_100": 387.189292543021,
+  "protein_100": 71.2
+ },
+ "coles:5884490": {
+  "serve_g": 34.0,
+  "serves": 23.0,
+  "kcal_serve": 123.56596558317399,
+  "protein_serve": 23.0,
+  "kcal_100": 363.2887189292543,
+  "protein_100": 67.6
+ },
+ "coles:7850783": {
+  "serve_g": 500.0,
+  "serves": 1.0,
+  "kcal_serve": 346.5583173996176,
+  "protein_serve": 30.0,
+  "kcal_100": 69.55066921606118,
+  "protein_100": 6.0
+ },
+ "coles:1844427": {
+  "serve_g": 75.0,
+  "serves": 2.0,
+  "kcal_serve": 93.21223709369025,
+  "protein_serve": 16.1,
+  "kcal_100": 124.28298279158699,
+  "protein_100": 21.4
+ },
+ "coles:6258498": {
+  "serve_g": 425.0,
+  "serves": 1.0,
+  "kcal_serve": 291.5869980879541,
+  "protein_serve": 30.0,
+  "kcal_100": 68.83365200764818,
+  "protein_100": 7.1
+ },
+ "coles:5884478": {
+  "serve_g": 45.0,
+  "serves": 17.0,
+  "kcal_serve": 168.7380497131931,
+  "protein_serve": 31.0,
+  "kcal_100": 375.23900573613764,
+  "protein_100": 68.9
+ },
+ "coles:5884467": {
+  "serve_g": 45.0,
+  "serves": 17.0,
+  "kcal_serve": 171.60611854684512,
+  "protein_serve": 30.0,
+  "kcal_100": 380.019120458891,
+  "protein_100": 66.7
+ },
+ "coles:7744946": {
+  "serve_g": 35.0,
+  "serves": 11.0,
+  "kcal_serve": 135.2772466539197,
+  "protein_serve": 26.5,
+  "kcal_100": 387.189292543021,
+  "protein_100": 75.6
+ },
+ "coles:7744935": {
+  "serve_g": 35.0,
+  "serves": 11.0,
+  "kcal_serve": 135.75525812619503,
+  "protein_serve": 26.0,
+  "kcal_100": 387.189292543021,
+  "protein_100": 74.4
+ },
+ "coles:3900733": {
+  "serve_g": 500.0,
+  "serves": 1.0,
+  "kcal_serve": 291.5869980879541,
+  "protein_serve": 30.0,
+  "kcal_100": 58.31739961759082,
+  "protein_100": 6.0
+ },
+ "coles:3900642": {
+  "serve_g": 500.0,
+  "serves": 1.0,
+  "kcal_serve": 310.70745697896746,
+  "protein_serve": 30.0,
+  "kcal_100": 61.90248565965583,
+  "protein_100": 6.0
+ },
+ "coles:3748672": {
+  "serve_g": 45.0,
+  "serves": 20.0,
+  "kcal_serve": 179.7323135755258,
+  "protein_serve": 30.1,
+  "kcal_100": 399.1395793499044,
+  "protein_100": 67.0
+ },
+ "coles:3748694": {
+  "serve_g": 45.0,
+  "serves": 20.0,
+  "kcal_serve": 184.75143403441683,
+  "protein_serve": 30.5,
+  "kcal_100": 411.08986615678776,
+  "protein_100": 67.7
+ }
+}

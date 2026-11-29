@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Protein Deals">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<title>Protein Deals</title>
+<style>
+  :root {
+    --bg: #0f1115; --card: #181b21; --line: #262a33; --text: #e9ebef; --dim: #8b919d;
+    --accent: #7ee0a1; --warn: #f2b84b; --bad: #ef6b6b;
+    --coles: #e5323a; --woolworths: #1f9a52; --chemist: #2f7fd6;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: rgba(15,17,21,.94); backdrop-filter: blur(10px);
+           padding: calc(env(safe-area-inset-top) + 10px) 14px 10px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 20px; margin: 0 0 2px; letter-spacing: -.3px; }
+  .sub { color: var(--dim); font-size: 12px; }
+  .row { display: flex; gap: 6px; overflow-x: auto; margin-top: 9px; scrollbar-width: none; }
+  .row::-webkit-scrollbar { display: none; }
+  .chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--dim); border-radius: 999px;
+          padding: 6px 12px; font-size: 13px; font-weight: 600; }
+  .chip.on { color: #fff; border-color: transparent; background: #3a3f4a; }
+  .chip.store.on[data-v=coles] { background: var(--coles); }
+  .chip.store.on[data-v=woolworths] { background: var(--woolworths); }
+  .chip.store.on[data-v=chemist] { background: var(--chemist); }
+  .chip.cat.on { background: var(--accent); color: #0b1a11; }
+  .controls { display: flex; gap: 8px 12px; margin-top: 9px; align-items: center; flex-wrap: wrap; }
+  input[type=search], select { flex: 1; min-width: 0; background: var(--card); color: var(--text); border: 1px solid var(--line);
+          border-radius: 10px; padding: 8px 10px; font-size: 14px; }
+  select { flex: none; width: auto; }
+  label.tog { display: flex; align-items: center; gap: 5px; color: var(--dim); font-size: 13px; white-space: nowrap; }
+  main { padding: 10px 12px calc(env(safe-area-inset-bottom) + 30px); }
+  .banner { background: #2a2414; color: var(--warn); border-radius: 10px; padding: 8px 10px; font-size: 13px; margin-bottom: 10px; }
+  .banner.bad { background: #2a1616; color: var(--bad); }
+  .card { display: grid; grid-template-columns: 64px 1fr; gap: 10px; background: var(--card); border: 1px solid var(--line);
+          border-radius: 14px; padding: 10px; margin-bottom: 8px; }
+  .card img, .noimg { width: 64px; height: 64px; object-fit: contain; background: #fff; border-radius: 10px; }
+  .noimg { background: var(--line); }
+  .name { font-size: 14px; font-weight: 600; margin: 0 0 3px; color: var(--text); text-decoration: none; display: block; }
+  .meta { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--dim); }
+  .tag { border-radius: 6px; padding: 1px 6px; font-weight: 700; font-size: 11px; color: #fff; }
+  .tag.coles { background: var(--coles); } .tag.woolworths { background: var(--woolworths); } .tag.chemist { background: var(--chemist); }
+  .off { background: var(--warn); color: #241a00; }
+  .price { font-size: 16px; font-weight: 700; color: var(--text); }
+  .was { text-decoration: line-through; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-top: 8px; }
+  .stat { background: #12151a; border-radius: 9px; padding: 6px 7px; }
+  .stat b { display: block; font-size: 15px; }
+  .stat span { font-size: 10.5px; color: var(--dim); }
+  .stat.best b { color: var(--accent); }
+  .fix { margin-top: 8px; font-size: 12px; color: var(--warn); background: none; border: 1px dashed #5a4a20; border-radius: 8px; padding: 5px 8px; }
+  .warn { margin-top: 7px; font-size: 12px; color: var(--bad); }
+  .go { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; text-decoration: none;
+        color: #fff; border-radius: 8px; padding: 5px 10px; background: #3a3f4a; }
+  .go.coles { background: var(--coles); } .go.woolworths { background: var(--woolworths); } .go.chemist { background: var(--chemist); }
+  .note { margin-top: 7px; font-size: 11.5px; color: var(--dim); }
+  .empty { color: var(--dim); text-align: center; padding: 40px 10px; }
+  dialog { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 16px; width: min(92vw, 380px); }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  dialog h3 { margin: 0 0 4px; font-size: 16px; }
+  dialog p { margin: 0 0 10px; font-size: 12px; color: var(--dim); }
+  .f { display: flex; gap: 8px; align-items: center; margin: 8px 0; font-size: 13px; }
+  .f span { flex: 1; color: var(--dim); }
+  .f input, .f select { width: 110px; flex: none; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px; font-size: 15px; }
+  .btns { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; }
+  .btns button { border: 0; border-radius: 9px; padding: 8px 14px; font-weight: 600; font-size: 14px; }
+  .primary { background: var(--accent); color: #0b1a11; } .ghost { background: var(--line); color: var(--text); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Protein Deals</h1>
+  <div class="sub" id="updated">Loading...</div>
+  <div class="row" id="stores"></div>
+  <div class="row" id="cats"></div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search (musashi, whey...)">
+    <select id="sort">
+      <option value="ppp">$ / 10g protein</option>
+      <option value="kpp">kcal / 10g protein</option>
+      <option value="off">% off</option>
+      <option value="price">Price</option>
+    </select>
+  </div>
+  <div class="controls">
+    <label class="tog"><input type="checkbox" id="specials" checked> Specials only</label>
+    <label class="tog"><input type="checkbox" id="hasdata"> Hide missing nutrition</label>
+    <label class="tog"><input type="checkbox" id="nomarket" checked> Hide Woolies Marketplace</label>
+  </div>
+</header>
+<main id="list"></main>
+
+<dialog id="fixdlg">
+  <form method="dialog" id="fixform">
+    <h3 id="fixname"></h3>
+    <p>Copy these off the nutrition panel. Saved on this phone only.</p>
+    <div class="f"><span>Protein per 100g / 100mL</span><input name="p100" inputmode="decimal" placeholder="g"></div>
+    <div class="f"><span>Energy per 100g / 100mL</span><input name="e100" inputmode="decimal">
+      <select name="eunit"><option>kJ</option><option>kcal</option></select></div>
+    <div class="f"><span>Total pack size (g or mL)</span><input name="pack" inputmode="decimal"></div>
+    <div class="btns"><button value="clear" class="ghost">Clear</button><button value="cancel" class="ghost">Cancel</button><button value="save" class="primary">Save</button></div>
+  </form>
+</dialog>
+
+<script>
+const STORES = { coles: "Coles", woolworths: "Woolies", chemist: "Chemist Warehouse" };
+const CATS = { all: "All", powder: "Powder", bar: "Bars", rtd: "RTD shakes", snack: "Other" };
+const KJ_PER_KCAL = 4.184;
+const MIN_KPP = 38; // 10g protein alone is ~40.6 kcal, so lower means bad label data
+const MIN_PPP = 0.2; // cheapest bulk whey is ~$0.30 per 10g protein, so below $0.20 means a pack-size mistake
+
+const store = {  // localStorage can throw (private mode etc.), so never let it break the app
+  get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+};
+
+const state = {
+  stores: store.get("stores", Object.keys(STORES)),
+  cat: store.get("cat", "all"),
+  sort: store.get("sort", "ppp"),
+  specials: store.get("specials", true),
+  hasdata: store.get("hasdata", false),
+  nomarket: store.get("nomarket", true),
+  q: "",
+};
+let DATA = { items: [], stores: {} };
+
+// ---------- the maths ----------
+// protein in pack P = p100 * m / 100   (or p_serve * n_serves)
+// $ per 10g protein  = 10 * price / P
+// kcal per 10g protein = 10 * kcal100 / p100   (pack size cancels out)
+function nutrition(it) {
+  const ov = store.get("ov:" + it.store + ":" + it.id, null);
+  const n = { ...(it.nutrition || {}) };
+  let pack = it.pack_amount;
+  if (ov) {
+    if (ov.p100) n.protein_100 = ov.p100;
+    if (ov.k100) n.kcal_100 = ov.k100;
+    if (ov.pack) pack = ov.pack;
+  }
+  return { n, pack, ov };
+}
+
+function metrics(it) {
+  const { n, pack, ov } = nutrition(it);
+  let proteinPack = null;
+  if (n.protein_100 && pack) proteinPack = n.protein_100 * pack / 100;
+  else if (n.protein_serve && n.serves) proteinPack = n.protein_serve * n.serves;
+  else if (it.protein_pack) proteinPack = it.protein_pack; // from "45g protein" claims, already x units
+
+  let kpp = null;
+  if (n.kcal_100 && n.protein_100) kpp = 10 * n.kcal_100 / n.protein_100;
+  else if (n.kcal_serve && n.protein_serve) kpp = 10 * n.kcal_serve / n.protein_serve;
+
+  const ppp = proteinPack ? 10 * it.price / proteinPack : null;
+  const off = it.was && it.was > it.price ? (it.was - it.price) / it.was : 0;
+  // sanity checks: scraper flags (dropped once you've corrected the values) + the kcal floor
+  const warn = ov ? [] : [...(it.flags || [])];
+  if (kpp && kpp < MIN_KPP && !warn.some((w) => w.startsWith("energy"))) warn.push("energy too low for the protein listed");
+  if (ppp && ppp < MIN_PPP) warn.push("price per protein looks too cheap, check the pack size");
+  const guessed = !(n.protein_100 && pack) && !(n.protein_serve && n.serves) && it.protein_pack ? it.protein_source : null;
+  return { proteinPack, ppp, kpp, off, warn, guessed, edited: !!ov };
+}
+
+// ---------- UI ----------
+const $ = (id) => document.getElementById(id);
+const money = (v) => "$" + v.toFixed(2);
+
+function chips() {
+  $("stores").innerHTML = Object.entries(STORES).map(([k, v]) =>
+    `<button class="chip store ${state.stores.includes(k) ? "on" : ""}" data-v="${k}">${v}</button>`).join("");
+  $("cats").innerHTML = Object.entries(CATS).map(([k, v]) =>
+    `<button class="chip cat ${state.cat === k ? "on" : ""}" data-v="${k}">${v}</button>`).join("");
+}
+
+function render() {
+  const q = state.q.trim().toLowerCase();
+  let rows = DATA.items
+    .filter((it) => state.stores.includes(it.store))
+    .filter((it) => state.cat === "all" || it.category === state.cat)
+    .filter((it) => !state.specials || it.on_special)
+    .filter((it) => !state.nomarket || !it.market)
+    .filter((it) => !q || (it.name + " " + it.brand).toLowerCase().includes(q))
+    .map((it) => ({ it, m: metrics(it) }))
+    .filter((r) => !state.hasdata || (r.m.ppp && r.m.kpp));
+
+  const key = { ppp: (r) => r.m.ppp, kpp: (r) => r.m.kpp, price: (r) => r.it.price, off: (r) => -r.m.off }[state.sort];
+  rows.sort((a, b) => {
+    const x = key(a), y = key(b);
+    if (x == null && y == null) return 0;
+    if (x == null) return 1;
+    if (y == null) return -1;
+    return x - y;
+  });
+
+  const banners = [];
+  if (DATA.sample) banners.push(`<div class="banner">Sample data with made-up prices. Run the scraper to get real deals.</div>`);
+  for (const [k, s] of Object.entries(DATA.stores || {}))
+    if (s.ok === false && state.stores.includes(k))
+      banners.push(`<div class="banner bad">${STORES[k]} failed last update, showing older data. ${esc(s.error || "")}</div>`);
+
+  $("list").innerHTML = banners.join("") + (rows.length ? rows.map(card).join("") :
+    `<div class="empty">Nothing matches. Try turning off "Specials only" or picking more stores.</div>`);
+}
+
+function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function card({ it, m }) {
+  const img = it.image ? `<img src="${esc(it.image)}" loading="lazy" referrerpolicy="no-referrer" alt="">` : `<div class="noimg"></div>`;
+  const off = m.off >= 0.05 ? `<span class="tag off">${Math.round(m.off * 100)}% off</span>` : "";
+  const promo = it.promo && !/half price/i.test(it.promo) ? `<span>${esc(it.promo)}</span>` : "";
+  const was = m.off ? `<span class="was">${money(it.was)}</span>` : "";
+  const missing = !m.ppp || !m.kpp;
+  const best = state.sort === "kpp" ? "kpp" : "ppp";
+  return `<div class="card">
+    <a href="${esc(it.url)}" target="_blank" rel="noopener">${img}</a>
+    <div>
+      <a class="name" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a>
+      <div class="meta"><span class="tag ${it.store}">${STORES[it.store]}</span>${off}
+        <span class="price">${money(it.price)}</span>${was}${promo}</div>
+      <div class="stats">
+        <div class="stat ${best === "ppp" ? "best" : ""}"><b>${m.ppp ? money(m.ppp) : "?"}</b><span>per 10g protein</span></div>
+        <div class="stat ${best === "kpp" ? "best" : ""}"><b>${m.kpp ? Math.round(m.kpp) : "?"}</b><span>kcal / 10g protein</span></div>
+        <div class="stat"><b>${m.proteinPack ? Math.round(m.proteinPack) + "g" : "?"}</b><span>protein in pack</span></div>
+      </div>
+      <a class="go ${it.store}" href="${esc(it.url)}" target="_blank" rel="noopener">View at ${STORES[it.store]} ↗</a>
+      ${m.guessed ? `<div class="note">Protein taken from the product ${m.guessed}, no nutrition panel</div>` : ""}
+      ${m.warn.length ? `<div class="warn">Check data: ${esc(m.warn.join(", "))}</div>` : ""}
+      ${missing || m.edited || m.warn.length ? `<button class="fix" data-fix="${it.store}:${esc(it.id)}">${m.edited ? "Edit my nutrition values" : missing ? "Missing nutrition, add it" : "Fix nutrition values"}</button>` : ""}
+    </div></div>`;
+}
+
+let fixing = null;
+function openFix(key) {
+  fixing = DATA.items.find((it) => it.store + ":" + it.id === key);
+  if (!fixing) return;
+  const { n, pack } = nutrition(fixing);
+  const f = $("fixform");
+  $("fixname").textContent = fixing.name;
+  f.p100.value = n.protein_100 ?? "";
+  f.e100.value = n.kcal_100 ? Math.round(n.kcal_100 * KJ_PER_KCAL) : "";
+  f.eunit.value = "kJ";
+  f.pack.value = pack ?? "";
+  $("fixdlg").showModal();
+}
+
+$("fixdlg").addEventListener("close", () => {
+  const v = $("fixdlg").returnValue, f = $("fixform"), k = "ov:" + fixing.store + ":" + fixing.id;
+  if (v === "clear") { try { localStorage.removeItem(k); } catch {} }
+  if (v === "save") {
+    const num = (x) => { const n = parseFloat(x); return isFinite(n) && n > 0 ? n : null; };
+    const e = num(f.e100.value);
+    store.set(k, { p100: num(f.p100.value), k100: e && (f.eunit.value === "kJ" ? e / KJ_PER_KCAL : e), pack: num(f.pack.value) });
+  }
+  render();
+});
+
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.fix) return openFix(b.dataset.fix);
+  if (b.classList.contains("store")) {
+    const v = b.dataset.v;
+    state.stores = state.stores.includes(v) ? state.stores.filter((s) => s !== v) : [...state.stores, v];
+    store.set("stores", state.stores);
+  } else if (b.classList.contains("cat")) {
+    state.cat = b.dataset.v; store.set("cat", state.cat);
+  } else return;
+  chips(); render();
+});
+$("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+$("sort").addEventListener("change", (e) => { state.sort = e.target.value; store.set("sort", state.sort); render(); });
+$("specials").addEventListener("change", (e) => { state.specials = e.target.checked; store.set("specials", state.specials); render(); });
+$("hasdata").addEventListener("change", (e) => { state.hasdata = e.target.checked; store.set("hasdata", state.hasdata); render(); });
+$("nomarket").addEventListener("change", (e) => { state.nomarket = e.target.checked; store.set("nomarket", state.nomarket); render(); });
+
+async function load() {
+  $("sort").value = state.sort;
+  $("specials").checked = state.specials;
+  $("hasdata").checked = state.hasdata;
+  $("nomarket").checked = state.nomarket;
+  chips();
+  try {
+    const r = await fetch("deals.json", { cache: "no-cache" });
+    DATA = await r.json();
+    const d = new Date(DATA.updated);
+    $("updated").textContent = `Updated ${d.toLocaleDateString("en-AU", { weekday: "short", day: "numeric", month: "short" })} · ${DATA.items.length} products`;
+  } catch (e) {
+    $("updated").textContent = "Couldn't load deals.json";
+  }
+  render();
+}
+load();
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
