@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-04T08:13+00:00",
+ "updated": "2026-12-05T08:07+00:00",
  "stores": {
   "coles": {
-   "ok": true,
+   "ok": false,
+   "error": "Failed to perform, curl: (28) Operation timed out after 332314 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
    "count": 304,
    "updated": "2026-12-04T08:13+00:00"
   },
