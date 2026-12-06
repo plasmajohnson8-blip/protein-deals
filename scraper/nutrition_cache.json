@@ -6683,5 +6683,111 @@
   "protein_serve": 29.1,
   "kcal_100": 401.52963671128106,
   "protein_100": 72.8
+ },
+ "coles:3620227": {
+  "_none_since": "2026-12-06T08:07+00:00"
+ },
+ "coles:1048400": {
+  "serve_g": 32.0,
+  "serves": 4.0,
+  "kcal_serve": 117.82982791586997,
+  "protein_serve": 11.4,
+  "kcal_100": 368.06883365200764,
+  "protein_100": 35.6
+ },
+ "coles:1338400": {
+  "serve_g": 160.0,
+  "serves": 1.0,
+  "kcal_serve": 147.7055449330784,
+  "protein_serve": 15.0,
+  "kcal_100": 92.25621414913958,
+  "protein_100": 9.4
+ },
+ "coles:1155487": {
+  "serve_g": 200.0,
+  "serves": 4.5,
+  "kcal_serve": 110.89866156787762,
+  "protein_serve": 16.6,
+  "kcal_100": 55.44933078393881,
+  "protein_100": 8.3
+ },
+ "coles:8096309": {
+  "serve_g": 30.0,
+  "serves": 15.0,
+  "kcal_serve": 111.85468451242829,
+  "protein_serve": 25.2,
+  "kcal_100": 372.848948374761,
+  "protein_100": 84.2
+ },
+ "coles:4992409": {
+  "serve_g": 40.0,
+  "serves": 12.0,
+  "kcal_serve": 156.78776290630975,
+  "protein_serve": 30.1,
+  "kcal_100": 391.96940726577435,
+  "protein_100": 75.2
+ },
+ "coles:7501343": {
+  "serve_g": 10.0,
+  "serves": 30.0,
+  "kcal_serve": 5.497131931166348,
+  "protein_serve": 0.0,
+  "kcal_100": 0.9560229445506692,
+  "protein_100": 0.0
+ },
+ "coles:9012858": {
+  "serve_g": 60.0,
+  "serves": 4.0,
+  "kcal_serve": 238.76673040152963,
+  "protein_serve": 20.1,
+  "kcal_100": 396.7495219885277,
+  "protein_100": 33.5
+ },
+ "coles:9012836": {
+  "serve_g": 60.0,
+  "serves": 4.0,
+  "kcal_serve": 236.37667304015295,
+  "protein_serve": 20.0,
+  "kcal_100": 394.35946462715106,
+  "protein_100": 33.4
+ },
+ "coles:1548741": {
+  "_none_since": "2026-12-06T08:08+00:00"
+ },
+ "coles:1495678": {
+  "_none_since": "2026-12-06T08:08+00:00"
+ },
+ "coles:6177035": {
+  "_none_since": "2026-12-06T08:08+00:00"
+ },
+ "coles:6040493": {
+  "_none_since": "2026-12-06T08:12+00:00"
+ },
+ "coles:6040584": {
+  "_none_since": "2026-12-06T08:12+00:00"
+ },
+ "coles:6040460": {
+  "serve_g": 100.0,
+  "serves": 1.0,
+  "kcal_serve": 207.45697896749522,
+  "protein_serve": 11.2,
+  "kcal_100": 518.642447418738,
+  "protein_100": 27.9
+ },
+ "coles:9954407": {
+  "serve_g": 600.0,
+  "serves": 1.0,
+  "kcal_serve": 63.33652007648183,
+  "protein_serve": 0.0,
+  "kcal_100": 10.51625239005736,
+  "protein_100": 0.0
+ },
+ "coles:1748988": {
+  "serve_g": 90.0,
+  "serves": 1.0,
+  "kcal_serve": 353.7284894837476,
+  "protein_serve": 44.0,
+  "kcal_100": 394.35946462715106,
+  "protein_100": 49.0
  }
 }
