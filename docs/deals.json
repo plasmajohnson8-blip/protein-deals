@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-19T08:13+00:00",
+ "updated": "2026-12-20T08:13+00:00",
  "stores": {
   "coles": {
-   "ok": true,
+   "ok": false,
+   "error": "coles: the store's bot protection is refusing requests right now (rate limited). Wait 30-60 minutes and run again.",
    "count": 269,
    "updated": "2026-12-19T08:13+00:00"
   },
